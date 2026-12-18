@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rapidinha QJGP</title>
+<meta name="claude:search" content="Placar da Rapidinha QJGP, jogo de pênaltis entre amigos. Classificação geral ordenável, recordes com data, títulos de King e Toilet of the Month, histórico de todas as rodadas com filtros e perfil de cada jogador. Visual de ranking esportivo para celular.">
+<style>
+:root{--bg:#fafafa;--card:#fff;--tx:#17171a;--mu:#6e6e78;--ac:#4f46e5;--bd:#e8e8ea;--gold:#d99a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0b;--card:#131315;--tx:#ededf0;--mu:#9a9aa4;--ac:#8b8cff;--bd:#26262a}}
+:root[data-theme="dark"]{--bg:#0a0a0b;--card:#131315;--tx:#ededf0;--mu:#9a9aa4;--ac:#8b8cff;--bd:#26262a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header{text-align:center;padding:20px 14px 16px;background:linear-gradient(135deg,#1e1b4b,#4338ca 55%,#7c3aed);color:#fff;border-radius:0 0 28px 28px;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;right:-40px;top:-50px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.08)}
+.logo{width:56px;height:56px;margin:0 auto 6px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:30px;border:2px solid rgba(255,255,255,.3)}
+h1{margin:0 0 10px;font-size:28px;letter-spacing:.5px;white-space:nowrap}h1 span{background:linear-gradient(90deg,#fcd34d,#f59e0b);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:2px 0 10px;color:#ddd9ff;font-size:13px}
+.hs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}.hs span{background:rgba(255,255,255,.15);border-radius:14px;padding:3px 10px;font-size:12px;white-space:nowrap}
+nav{display:flex;gap:6px;padding:10px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:22px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac);box-shadow:0 3px 10px rgba(79,70,229,.4)}
+main{max-width:760px;margin:0 auto;padding:6px 12px 30px}section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:12px;margin-bottom:10px;box-shadow:0 2px 10px rgba(20,25,60,.07)}
+h2{font-size:18px;margin:14px 2px 8px}h3{font-size:14px;margin:12px 0 6px;color:var(--mu)}.note{color:var(--mu);font-size:12px;margin:6px 2px}.mu{color:var(--mu);font-size:13px}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{padding:9px 7px;text-align:center;border-bottom:1px solid var(--bd);white-space:nowrap}th{font-size:14px;cursor:pointer;user-select:none}th.n,td.n{text-align:left}
+tbody tr:last-child td{border-bottom:0}td.n{font-weight:600}td.n a{cursor:pointer}td.n small{display:block;font-weight:400;font-size:12px;color:var(--mu);min-height:1px}
+.st1,.st2{position:sticky;background:var(--card);z-index:1}.st1{left:0;min-width:44px}.st2{left:44px;box-shadow:2px 0 4px -2px rgba(0,0,0,.25)}
+th.sel{color:var(--ac);box-shadow:inset 0 -3px var(--ac)}td.sc2{background:rgba(79,70,229,.09);font-weight:700}
+.lg b{font-size:14px}.lgg{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;margin-top:8px;font-size:13px}.lgg span{white-space:nowrap}
+.chp{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.chp span{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:2px 8px;font-size:13px;white-space:nowrap}
+.warn{background:rgba(224,101,58,.12);border:1px solid rgba(224,101,58,.5);border-radius:12px;padding:9px 12px;font-size:13px;margin-bottom:10px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:14px 8px;text-align:center;box-shadow:0 2px 10px rgba(20,25,60,.07)}
+.te{font-size:30px}.tt{font-size:12px;color:var(--mu);min-height:32px;display:flex;align-items:center;justify-content:center}.tn{font-size:40px;font-weight:800;color:var(--gold);line-height:1.1;margin-bottom:4px}
+.tl{font-weight:700;white-space:nowrap;margin-top:4px}.tl small{display:block;font-weight:400;font-size:12px;color:var(--mu)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}.two .card{margin:0}.two h3{margin:0 0 8px;color:var(--tx);font-size:14px}
+.tr{padding:7px 0;border-top:1px solid var(--bd)}.tr:first-of-type{border-top:0}.trh{display:flex;align-items:center;gap:8px;white-space:nowrap;font-weight:600}
+.bn{display:inline-block;min-width:26px;text-align:center;background:var(--ac);color:#fff;border-radius:9px;padding:1px 6px;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px}.chips i{font-style:normal;font-size:11px;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:0 6px;color:var(--mu);white-space:nowrap}
+details.card summary{cursor:pointer;list-style:none}details.card summary::-webkit-details-marker{display:none}
+.ph{display:flex;justify-content:space-between;align-items:center}.cv{font-size:12px;color:var(--ac);font-weight:600}.c2,details[open] .c1{display:none}details[open] .c2{display:inline}
+.pw{font-size:13px;color:var(--mu);margin-top:2px}details[open] summary{margin-bottom:8px}
+.r1 td{background:rgba(217,154,0,.22)}.r2 td{background:rgba(148,163,184,.28)}.r3 td{background:rgba(180,110,60,.22)}.rt td{background:rgba(224,101,58,.2)}
+.flt{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px;margin-bottom:6px}select{width:100%;padding:9px 8px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:14px}
+.rd{border-left:4px solid var(--ac)}.rh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}.rn{font-weight:800;font-size:17px;margin-right:4px}
+.ch{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:2px 9px;font-size:12px;white-space:nowrap}
+.grp{padding:6px 0}.grp+.grp{border-top:1px dashed var(--bd)}.l{white-space:nowrap}.hl{background:rgba(124,58,237,.18);border-radius:8px;padding:1px 6px;margin:0 -6px;font-weight:700}
+.anul{background:rgba(224,101,58,.12);border-radius:10px;padding:5px 10px;font-size:13px;margin-bottom:6px}
+.pfh{display:flex;gap:12px;align-items:center}.pfe{font-size:46px}.pfh h2{margin:0}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.st{background:var(--bg);border-radius:12px;text-align:center;padding:8px 2px}.st b{display:block;font-size:22px}.st span{font-size:12px;color:var(--mu)}
+.form{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.fc{border-radius:12px;text-align:center;padding:6px 0;background:var(--bg);border:1px solid var(--bd)}.fc span{display:block;font-size:20px;line-height:1.2;font-weight:700}.fc small{display:block;font-size:10px;color:var(--mu)}.f1{background:rgba(217,154,0,.22)}.f2{background:rgba(148,163,184,.28)}.f3{background:rgba(180,110,60,.22)}.fw{background:rgba(224,101,58,.2)}.fx{background:rgba(239,68,68,.16)}ul{padding-left:18px;margin:4px 0}li{margin:5px 0;font-size:14px}
+.obs{display:grid;gap:6px}.ob{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:8px 10px;font-size:14px}.ob>span{font-size:18px;line-height:1.3}.ob b{color:var(--ac)}.up,.dn{font-weight:700;font-size:12px;white-space:nowrap;border-radius:8px;padding:1px 7px}.up{color:#1f9d55;background:rgba(34,197,94,.18)}.dn{color:#e04848;background:rgba(239,68,68,.16)}
+.lgg{align-items:start}.lgg div{display:flex;gap:7px;font-size:13px}.lgg div span{flex:none;width:22px;text-align:center}.lgt{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mu);margin-top:10px}
+.sts{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}.sp{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:2px 9px;font-size:14px;white-space:nowrap}.form{display:flex;flex-wrap:wrap;gap:4px}.fc{width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;font-size:13px;font-weight:700;padding:0;background:var(--bg);border:1px solid var(--bd)}.rk{font-size:11px;font-weight:700;background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:0 6px;white-space:nowrap;color:var(--mu)}.lgg{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.lgg div{display:inline-flex;gap:6px;padding:3px 10px;border:1px solid var(--bd);border-radius:14px;background:var(--bg);font-size:12.5px;white-space:nowrap}.lgg div span{width:auto}.lg{padding:14px}.lgt{margin-top:12px}
+.rk.up{background:rgba(34,197,94,.18);color:#1f9d55;border-color:transparent}.rk.dn{background:rgba(239,68,68,.16);color:#e04848;border-color:transparent}
+</style></head><body>
+<header><h1>Rapidinha <span>QJGP</span></h1><div class="hs" id="hs"></div></header>
+<nav id="nav"></nav>
+<main>
+<section id="s0">
+<div class="card sc"><table id="tb"></table></div>
+<p class="note">Toque no título de uma coluna para ordenar (a colocação oficial fica sempre ao lado). Toque num nome para ver o perfil.</p>
+<div class="warn">⚠️ A 53ª rodada (07/01/26) foi anulada porque a bola furou.</div>
+<div class="card lg"><b>🏷️ Legenda</b><div class="lgt">Tabela</div><div class="lgg"><div><span>📊</span>Jogos disputados</div><div><span>🥇</span>Campeão</div><div><span>🥈</span>Vice</div><div><span>🥉</span>Terceiro</div><div><span>💩</span>Pior da rodada</div><div><span>✳️</span>Derrota especial</div><div><span>🔻</span>Confirmou e faltou</div><div><span>👑</span>KOTM (King of the Month)</div><div><span>🚽</span>TOTM (Toilet of the Month)</div></div><div class="lgt">Rodadas</div><div class="lgg"><div><span>🔒</span>Sem sofrer gol</div><div><span>⚽</span>Recorde de gols</div><div><span>🎖️</span>Recorde de vitórias seguidas</div><div><span>🧻</span>Recorde de cocôzinhos seguidos</div><div><span>💨</span>Sem posição (empate)</div></div></div>
+<div class="card"><b>⚖️ Critérios de desempate</b><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>+💨</span><span>–💩</span><span>–🔻</span><span>–✳️</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor.</p></div>
+</section>
+<section id="s1"><div id="rec"></div><p class="note">Os recordes são calculados sozinhos a partir das rodadas (exceto gols num jogo, que são anotados). A data é o dia em que o recorde foi alcançado.</p></section>
+<section id="s2"><div class="two"><div class="card"><h3>👑 King of the Month · KOTM</h3><div id="kk"></div></div><div class="card"><h3>🚽 Toilet of the Month · TOTM</h3><div id="tt2"></div></div></div><h2>📖 Histórico por período</h2><div id="per"></div></section>
+<section id="s3"><div class="flt"><select id="fp"></select><select id="fl"></select><select id="fv"></select></div><p class="note" id="cnt"></p><div id="rds"></div></section>
+<section id="s4"><select id="ps" style="margin-bottom:10px"></select><div id="pf"></div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const E={"Roscani": "🎈", "Pedrinho": "😤", "Ramon": "™️", "Fernando": "🐭", "Bernardo": "⚫️", "Humberto": "🌳", "Tirolo": "👂", "Castro": "👨‍🍼", "Ponês": "🚬", "Rufles": "👄", "Jorjão": "🦧", "Digo": "🐿️", "Biel": "🔩", "Luigi": "👃", "Suriano": "💪", "Gui": "👣", "Monare": "🏓", "Lucas": "🤭", "João Matheus": "📈", "Renato": "🙆‍♂️", "Thanos": "🏋️", "Lambari": "🐠"};
+const NAMES=Object.keys(E);
+const MS={JAN:1,FEV:2,MAR:3,ABR:4,MAI:5,JUN:6,JUL:7,AGO:8,SET:9,OUT:10,NOV:11,DEZ:12};
+const MN=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+// Rodadas: data|vidas|local (vazio = CT)|ordem (~ = 💨 sem posição)|💩|🔻
+const R=`06/12/24|5||Roscani,Bernardo,Pedrinho,Ponês|Lambari
+11/12/24|5||Roscani,Pedrinho,Bernardo|Ramon
+14/12/24|5||Ramon,Roscani,Bernardo*,Tirolo|Pedrinho
+17/12/24|5||Bernardo,Roscani,Fernando|Pedrinho
+19/12/24|5||Bernardo,Pedrinho,Ramon,Roscani*|Thanos
+26/12/24|5||Pedrinho,Fernando,Bernardo*,Roscani*|Ramon
+27/12/24|5||Pedrinho,Bernardo,Fernando,Ramon*,Roscani*,Biel|Tirolo*
+30/12/24|5||Ramon,Tirolo,Pedrinho*,Humberto*,Bernardo*,Fernando,Roscani*,Suriano*,Luigi*|Biel
+31/12/24|5||Humberto,Roscani,Ramon*,Pedrinho*,Bernardo,Rufles*|Tirolo*|Fernando
+31/12/24|3||Tirolo,Roscani,Ramon*,Pedrinho,Rufles|Humberto
+06/01/25|5||Bernardo,Pedrinho,Fernando,Ramon,Ponês|Jorjão*
+09/01/25|5||Bernardo,Pedrinho,Ramon,Fernando|Castro
+15/01/25|5||Roscani🔒,Pedrinho,Ramon*,Rufles,Ponês,Jorjão*|Lambari*|Bernardo
+17/01/25|5||Ramon⚽,Fernando,Bernardo*,Pedrinho*,Suriano*,Roscani|Ponês
+21/01/25|5||Roscani,Pedrinho,Ramon*,Bernardo,Fernando*|Digo*
+23/01/25|5||Ramon,Fernando⚽,Roscani,Bernardo,Rufles|Pedrinho*
+23/01/25|3||Ramon🔒,Bernardo,Roscani,Pedrinho,Rufles|Fernando
+24/01/25|5||Ramon🎖,Pedrinho,Roscani|Fernando
+24/01/25|3||Pedrinho,Ramon,Roscani|Fernando
+28/01/25|5||Pedrinho,Roscani🔒,Ramon,Ponês,Castro*,Lambari,Thanos*|Fernando*🧻
+29/01/25|5||Roscani,Fernando🔒,Ramon,Ponês,Bernardo*,Humberto*|Tirolo*|Pedrinho
+30/01/25|5||Ramon,Bernardo⚽,Fernando,Pedrinho,Roscani|Rufles
+05/02/25|5||Pedrinho,Roscani,Fernando,Ramon*|Thanos*
+06/02/25|5||Roscani,Fernando,Pedrinho*,Ramon*|Bernardo
+11/02/25|5||Roscani,Pedrinho,Ramon*,Fernando*|Bernardo*
+12/02/25|5||Fernando,Roscani🔒,Pedrinho*|Bernardo*
+12/02/25|3||Roscani🔒,Pedrinho🔒,Fernando|Bernardo🧻
+14/02/25|5||Roscani🔒,Ramon,Fernando,Pedrinho*|Lambari*
+18/02/25|5||Pedrinho,Roscani,Fernando|Ponês
+18/02/25|3||Pedrinho,Roscani🔒,Ponês|Fernando
+21/02/25|5||Roscani🔒,Fernando,Ponês*,Pedrinho*|Lambari
+28/02/25|5||Roscani🔒,Pedrinho🔒,Ponês|Ramon*
+01/03/25|5||Rufles,Roscani,Pedrinho,Humberto*,Tirolo|Bernardo*
+03/03/25|3||Tirolo,Pedrinho,Bernardo|Roscani
+01/05/25|3||Tirolo,Roscani⚽,Humberto,Fernando*,Pedrinho,Ponês*,Ramon|Bernardo
+20/06/25|5||Pedrinho,Roscani,Tirolo|Fernando
+07/07/25|5||Roscani,Pedrinho,Fernando,Lambari,Ponês,Bernardo|Lucas
+09/07/25|5||Fernando,Roscani,Bernardo*|Pedrinho|Rufles
+11/07/25|5||Roscani,Fernando,Pedrinho,Ponês|Rufles*
+15/07/25|5||Ponês,Roscani,Fernando,Pedrinho,Bernardo*|Jorjão*|Digo
+16/07/25|5||Roscani,Fernando,Pedrinho|Bernardo*
+22/07/25|5||Roscani,Digo,Pedrinho,Fernando,Bernardo,Ponês|Lambari
+28/07/25|5|Campão|Roscani🎖,Bernardo,Fernando|Pedrinho
+18/10/25|5|Campão|Roscani,Pedrinho,Ramon,Humberto|Tirolo
+21/11/25|5||Humberto,Roscani,Pedrinho,Rufles|Tirolo
+13/12/25|5||Roscani⚽,Pedrinho,Humberto,Tirolo,Rufles,Bernardo*|Jorjão
+17/12/25|5||Roscani,Fernando,Pedrinho|Bernardo*
+23/12/25|5||Tirolo,Roscani,Humberto,Ramon*,Fernando,Pedrinho|Bernardo*
+26/12/25|5||Fernando,Pedrinho,Roscani,Bernardo|Ramon
+29/12/25|5||Pedrinho,Roscani,Ramon*,Tirolo,Bernardo|Fernando*
+31/12/25|5||Roscani,Fernando,Tirolo,Pedrinho|Monare
+02/01/26|5||Pedrinho,Ponês,Roscani|Ramon*
+07/01/26|5||~Castro,~Fernando,~Pedrinho,~Roscani,~Rufles,Renato*|Ponês*|Jorjão,Gui
+08/01/26|5||Pedrinho,Fernando,Rufles*,Roscani|Castro|Bernardo
+19/01/26|5||Roscani,Fernando,Pedrinho|Rufles
+26/01/26|5||Fernando,Pedrinho,Roscani|Castro*
+27/01/26|5||Roscani,Fernando,Castro,Bernardo|Pedrinho
+29/01/26|5||Tirolo,Roscani,Pedrinho,Castro|Humberto
+29/01/26|5||Humberto,Pedrinho,Castro*,Roscani|Tirolo*
+29/01/26|3||Humberto,Castro,Pedrinho,Roscani|Tirolo
+30/01/26|5||Humberto,Roscani,Pedrinho,Castro|Tirolo*
+30/01/26|3||Roscani,Humberto,Castro,Tirolo|Pedrinho*
+30/01/26|5||Roscani,Castro,Pedrinho|Bernardo*
+06/02/26|5||Roscani,Humberto,Tirolo|Pedrinho*
+06/02/26|5||Pedrinho,Roscani,Humberto|Tirolo*
+13/02/26|5||Roscani,Tirolo,Bernardo,Pedrinho|Fernando*
+07/07/26|5||Bernardo,Fernando,Castro,Roscani|Rufles
+08/07/26|5||Roscani,Fernando,Castro|Rufles*
+10/07/26|5||Pedrinho,Fernando,Bernardo,Castro,Roscani|Jorjão*
+13/07/26|5||Pedrinho,Fernando,Castro*,Roscani*,Rufles,Jorjão|Renato
+21/07/26|5||Fernando,Roscani,Jorjão|Pedrinho*
+22/07/26|5||Castro,Pedrinho,Fernando*|Roscani
+28/07/26|5||Castro,Roscani,Fernando|Pedrinho*
+02/11/26|3||Ramon🔒,Fernando🔒,Biel,Pedrinho,Roscani,Castro,Rufles,Bernardo,Tirolo,Thanos|João Matheus
+16/12/26|3||Ponês🔒,Jorjão🔒,Rufles|Roscani|Bernardo`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
+const ANUL={53:"a bola furou"};
+const GOALS={5:[["Roscani",13,"13/12/25"]],3:[["Roscani",8,"01/05/25"]]};
+const PER=["DEZ/24","JAN/25","FEV/25","MAR-JUN/25","JUL/25","AGO-NOV/25","DEZ/25","JAN/26","FEV/26","MAR-JUN/26","JUL/26","AGO-NOV/26","DEZ/26"];
+const OPEN=["DEZ/26"];
+const bn=p=>p.replace(/^~/,"").replace(/[*🔒⚽🎖🧻].*$/u,"").trim();
+const has=(p,c)=>p.includes(c);
+const ym=d=>{const p=d.split("/");return+p[2]*12+ +p[1]};
+const rg=l=>{const[a,y]=l.split("/"),p=a.split("-");return[+y*12+MS[p[0]],+y*12+MS[p[p.length-1]]]};
+const nT=r=>r.o.filter(p=>p[0]=="~").length;
+const cmp=(a,b)=>{for(let i=0;i<a.length;i++)if(a[i]!=b[i])return b[i]-a[i];return 0};
+function stats(rs){const s={};const g=n=>s[n]=s[n]||{g:0,m1:0,m2:0,m3:0,d:0,w:0,a:0,x:0,L:0,G:0};
+rs.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const c=g(bn(p));c.g++;if(has(p,"*"))c.a++;if(has(p,"🔒"))c.L++;if(has(p,"⚽"))c.G++;if(p[0]=="~")c.d++;else{k++;if(k<4)c["m"+k]++}});
+const c=g(bn(r.w));c.g++;c.w++;if(has(r.w,"*"))c.a++;r.x.forEach(n=>{const c=g(n);c.g++;c.x++})});return s}
+const pk=c=>[c.m1,c.m2,c.m3,c.d,-c.w,-c.x,-c.a,c.g,c.L,c.G];
+function rank(s,kf){const L=Object.entries(s).map(([n,c])=>({n,c,k:kf(c)})).sort((a,b)=>cmp(a.k,b.k));L.forEach((o,i)=>o.p=i&&!cmp(o.k,L[i-1].k)?L[i-1].p:i+1);return L}
+// sequências (só contam as rodadas em que o jogador esteve; faltar não zera) e marcações automáticas de recorde
+const FL={},BS={w:{},c:{}},BD={w:{},c:{}};
+(()=>{const cur={w:{},c:{}},mx={w:0,c:0};R.forEach(r=>{const win=nT(r)?null:bn(r.o[0]),lose=bn(r.w);[...r.o.map(bn),lose].forEach(n=>{[["w",win],["c",lose]].forEach(([k,who])=>{if(n!=who){cur[k][n]=0;return}const c=cur[k][n]=(cur[k][n]||0)+1;if(c>(BS[k][n]||0)){BS[k][n]=c;BD[k][n]=r.d}if(c>=3&&c>=mx[k]){const f=FL[r.i]=FL[r.i]||{};(f[n]=f[n]||[]).push(k=="w"?"🎖️":"🧻")}if(c>mx[k])mx[k]=c})})})})();
+const LK={5:{},3:{}},LD={5:{},3:{}};
+R.forEach(r=>[...r.o,r.w].forEach(p=>{if(has(p,"🔒")){const n=bn(p);LK[r.v][n]=(LK[r.v][n]||0)+1;LD[r.v][n]=r.d}}));
+// períodos: KOTM = 1º da tabela do período, TOTM = último
+const PR=PER.map(l=>{const[a,b]=rg(l);const rs=R.filter(r=>{const t=ym(r.d);return t>=a&&t<=b});const L=rank(stats(rs),pk);const last=L.length?L[L.length-1].p:0;return{l,rs,L,open:OPEN.includes(l),top:L.filter(o=>o.p==1).map(o=>o.n),bot:L.filter(o=>o.p==last&&o.p>1).map(o=>o.n)}});
+const KM={},TM={};PR.forEach(p=>{if(p.open||!p.rs.length)return;p.top.forEach(n=>(KM[n]=KM[n]||[]).push(p.l));p.bot.forEach(n=>(TM[n]=TM[n]||[]).push(p.l))});
+// tabela geral
+const GS=stats(R);const cntF=n=>Object.values(FL).reduce((a,f)=>a+((f[n]||[]).filter(e=>e=="🎖️").length),0),cntC=n=>Object.values(FL).reduce((a,f)=>a+((f[n]||[]).filter(e=>e=="🧻").length),0);
+NAMES.forEach(n=>{const c=GS[n];if(!c)return;c.RW=cntF(n);c.RC=cntC(n);c.KC=(KM[n]||[]).length;c.TC=(TM[n]||[]).length});
+const GL=rank(GS,c=>[...pk(c),c.RW,-c.RC,c.KC,-c.TC]);
+// recordes
+const tpm=o=>{const m=Math.max(0,...Object.values(o));return[m,Object.keys(o).filter(n=>o[n]==m)]};
+const REC=[];
+[["🎖️","Vitórias seguidas","w"],["🧻","Cocôzinhos seguidos","c"]].forEach(([ic,t,k])=>{const[m,L]=tpm(BS[k]);REC.push({ic,t,v:m,L:L.map(n=>[n,BD[k][n]])})});
+[5,3].forEach(v=>{const a=GOALS[v],m=Math.max(...a.map(x=>x[1]));REC.push({ic:"⚽",t:`Gols num jogo (${v} vidas)`,v:m,L:a.filter(x=>x[1]==m).map(x=>[x[0],x[2]])})});
+[5,3].forEach(v=>{const[m,L]=tpm(LK[v]);REC.push({ic:"🔒",t:`Sem sofrer gol (${v} vidas)`,v:m,L:L.map(n=>[n,LD[v][n]])})});
+const BG={};const bg=n=>BG[n]=BG[n]||{w:0,c:0,g:[],l:[]};
+REC[0].L.forEach(([n])=>bg(n).w=1);REC[1].L.forEach(([n])=>bg(n).c=1);REC[2].L.forEach(([n])=>bg(n).g.push("₅"));REC[3].L.forEach(([n])=>bg(n).g.push("₃"));REC[4].L.forEach(([n])=>bg(n).l.push("₅"));REC[5].L.forEach(([n])=>bg(n).l.push("₃"));
+const badge=n=>{const b=BG[n];return b?[b.w?"🎖️":"",b.c?"🧻":"",b.g.length?"⚽"+b.g.join(""):"",b.l.length?"🔒"+b.l.join(""):""].filter(Boolean).join(" "):""};
+$("rec").innerHTML=`<div class="tiles">${REC.map(r=>`<div class="tile"><div class="te">${r.ic}</div><div class="tt">${r.t}</div><div class="tn">${r.v}</div>${r.L.map(([n,d])=>`<div class="tl">${E[n]} ${n}<small>${d}</small></div>`).join("")}</div>`).join("")}</div>`;
+// cabeçalho
+$("hs").innerHTML=`<span>📅 ${R.length} rodadas</span><span>👥 ${NAMES.length} jogadores</span><span>🕒 última: ${R[R.length-1].d}</span>`;
+// classificação ordenável
+const COLS=[["g","📊"],["m1","🥇"],["m2","🥈"],["m3","🥉"],["w","💩"],["a","✳️"],["x","🔻"],["KC","👑"],["TC","🚽"]];
+let SC=null,SD=1;
+function srt(k){if(!k||k==SC&&SD<0){SC=null;SD=1}else if(k==SC)SD=-1;else{SC=k;SD=1}tb()}
+function tb(){const L=GL.slice();if(SC)L.sort((a,b)=>(b.c[SC]-a.c[SC])*SD);
+$("tb").innerHTML=`<tr><th class="st1" onclick="srt(0)">#</th><th class="n st2" onclick="srt(0)">Jogador</th>${COLS.map(([k,h])=>`<th class="${SC==k?"sel":""}" onclick="srt('${k}')">${h}${SC==k?(SD>0?"▾":"▴"):""}</th>`).join("")}</tr>`+L.map(o=>`<tr><td class="st1">${o.p}º</td><td class="n st2"><a onclick="pf('${o.n}')">${E[o.n]} ${o.n}</a></td>${COLS.map(([k])=>`<td${SC==k?' class="sc2"':""}>${o.c[k]||"-"}</td>`).join("")}</tr>`).join("")}
+tb();
+// títulos
+const rk=M=>Object.entries(M).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>`<div class="tr"><div class="trh"><b class="bn">${l.length}</b><span>${E[n]} ${n}</span></div><div class="chips">${l.map(x=>`<i>${x}</i>`).join("")}</div></div>`).join("");
+$("kk").innerHTML=rk(KM);$("tt2").innerHTML=rk(TM);
+$("per").innerHTML=PR.slice().reverse().map(p=>{const sub=!p.rs.length?"Não houve disputa":p.open?`Em disputa · parcial: 👑 ${p.top.join(", ")} · 🚽 ${p.bot.join(", ")}`:`👑 ${p.top.join(", ")} · 🚽 ${p.bot.join(", ")}`;
+const body=p.rs.length?`<div class="sc"><table><tr><th>#</th><th class="n">Jogador</th><th>📊</th><th>🥇</th><th>🥈</th><th>🥉</th><th>💩</th><th>✳️</th><th>🔻</th></tr>${p.L.map(o=>`<tr class="${p.bot.includes(o.n)?"rt":o.p==1?"r1":o.p==2?"r2":o.p==3?"r3":""}"><td>${o.p}º</td><td class="n">${E[o.n]} ${o.n}</td><td>${o.c.g}</td><td>${o.c.m1}</td><td>${o.c.m2}</td><td>${o.c.m3}</td><td>${o.c.w}</td><td>${o.c.a}</td><td>${o.c.x}</td></tr>`).join("")}</table></div>`:`<p class="note">Sem rodadas nesse período.</p>`;
+return`<details class="card"><summary><div class="ph"><b>${p.l}</b><span class="cv"><span class="c1">clique para ver ▸</span><span class="c2">fechar ▾</span></span></div><div class="pw">${sub}</div></summary>${body}</details>`}).join("");
+// rodadas
+const ln=(p,r,pre,hp)=>{const n=bn(p),f=(FL[r.i]||{})[n]||[];return`<div class="l${n==hp?" hl":""}">${pre} ${E[n]||""} ${n}${has(p,"*")?" ✳️":""}${has(p,"🔒")?" 🔒":""}${has(p,"⚽")?" ⚽":""}${f.map(e=>" "+e).join("")}</div>`};
+const card=(r,hp)=>{let k=nT(r);const P=[],O=[];r.o.forEach(p=>{if(p[0]=="~"){P.push(ln(p,r,"💨",hp));return}k++;(k<4?P:O).push(ln(p,r,["🥇","🥈","🥉"][k-1]||k+"º",hp))});
+const g=a=>a.length?`<div class="grp">${a.join("")}</div>`:"";
+return`<div class="card rd" style="border-left-color:hsl(${(+r.d.split("/")[1]-1)*30},70%,55%)"><div class="rh"><span class="rn">${r.i}ª rodada</span><span class="ch">📅 ${r.d}</span><span class="ch">📍 ${r.loc}</span><span class="ch">❤️ ${r.v} vidas</span></div>${ANUL[r.i]?`<div class="anul">⚠️ Rodada anulada: ${ANUL[r.i]}</div>`:""}${g(P)}${g(O)}${g([ln(r.w,r,"💩",hp)])}${g(r.x.map(n=>ln(n,r,"🔻",hp)))}</div>`};
+function rd(){const p=$("fp").value,l=$("fl").value,v=$("fv").value;const L=R.slice().reverse().filter(r=>(!p||[...r.o.map(bn),bn(r.w),...r.x].includes(p))&&(!l||r.loc==l)&&(!v||r.v==v));
+$("cnt").textContent=`Mostrando ${L.length} de ${R.length} rodadas`;$("rds").innerHTML=L.map(r=>card(r,p)).join("")||'<p class="note">Nada encontrado.</p>'}
+const opt=(a,t)=>`<option value="">${t}</option>`+a.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join("");
+$("fp").innerHTML=opt(GL.map(o=>[o.n,E[o.n]+" "+o.n]),"Todos os jogadores");
+$("fl").innerHTML=opt([...new Set(R.map(r=>r.loc))].map(x=>[x,x]),"Todos os locais");
+$("fv").innerHTML=opt([...new Set(R.map(r=>r.v))].sort().map(x=>[x,x+" vidas"]),"Todas as vidas");
+["fp","fl","fv"].forEach(i=>$(i).onchange=rd);rd();
+// perfis
+const PL={};NAMES.forEach(n=>PL[n]=[]);
+R.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const n=bn(p);if(p[0]=="~")PL[n].push([r,"d"]);else{k++;PL[n].push([r,""+k])}});PL[bn(r.w)].push([r,"w"]);r.x.forEach(n=>PL[n].push([r,"x"]))});
+const POS={};R.forEach(r=>{const m={};let k=nT(r);r.o.forEach(p=>{if(p[0]!="~"){k++;m[bn(p)]=k}});m[bn(r.w)]=k+1;POS[r.i]=m});
+$("ps").innerHTML=GL.map(o=>`<option value="${o.n}">${E[o.n]} ${o.n}</option>`).join("");
+function pf(n){show(4);$("ps").value=n;pr()}
+function pr(){const n=$("ps").value||GL[0].n,o=GL.find(o=>o.n==n),c=o.c,T=R.length,sg=GL.reduce((a,o)=>a+o.c.g,0);
+const aw=GL.reduce((a,o)=>a+o.c.m1,0)/sg*100,ac=GL.reduce((a,o)=>a+o.c.w,0)/sg*100,pc=x=>c.g?Math.round(x/c.g*1000)/10:0;
+const H={1:"🥇",2:"🥈",3:"🥉",w:"💩",x:"🔻",d:"💨"},hv=x=>H[x]||x+"º",hc=x=>/^[123]$/.test(x)?"f"+x:/^\d+$/.test(x)?"fm":"f"+x,ls=PL[n].slice(-10);
+const mm={};PL[n].forEach(([r,t])=>{if(t=="1"){const k=r.d.slice(3);mm[k]=(mm[k]||0)+1}});const bm=Object.entries(mm).sort((a,b)=>b[1]-a[1])[0];
+const fm=k=>{const[m,y]=k.split("/");return MN[m-1].toUpperCase()+"/"+y};
+const rkp=(v,vals,lab,bad)=>{if(!v)return"";const r=1+vals.filter(x=>x>v).length,q=(r-1)/(vals.length-1),good=bad?q>=.67:q<=.33,poor=bad?q<=.33:q>=.67;return` <span class="rk${good?" up":poor?" dn":""}">${["🥇","🥈","🥉"][r-1]||""} ${r}º${lab||" do grupo"}</span>`};
+const wv=NAMES.map(x=>BS.w[x]||0),cv=NAMES.map(x=>BS.c[x]||0),l5=NAMES.map(x=>LK[5][x]||0),l3=NAMES.map(x=>LK[3][x]||0),gv=GL.map(o=>o.c.g),pv=GL.filter(o=>o.c.g>=5).map(o=>(o.c.m1+o.c.m2+o.c.m3)/o.c.g),kv=GL.map(o=>o.c.KC),tv=GL.map(o=>o.c.TC);
+const up=(x,y,inv)=>`<span class="${(inv?x<y:x>y)?"up":"dn"}">${x>y?"▲ acima":"▼ abaixo"} da média</span>`;
+const mine=PL[n];
+let mom="";{let cw=0,cc=0,i=mine.length-1;while(i>=0&&mine[i][1]=="1"){cw++;i--}i=mine.length-1;while(i>=0&&mine[i][1]=="w"){cc++;i--}const li=[...mine].reverse().findIndex(x=>x[1]=="1");
+mom=cw>=2?`Está em sequência de <b>${cw}</b> vitórias seguidas.`:cc>=2?`Está em sequência de <b>${cc}</b> cocôzinhos seguidos.`:li==0?`Venceu a última rodada em que jogou (<b>${mine[mine.length-1][0].d}</b>).`:li>0?`Última vitória em <b>${mine[mine.length-1-li][0].d}</b>: já são <b>${li}</b> rodada${li>1?"s":""} sem vencer.`:""}
+let fr="";{const h2={};R.forEach(r=>{const m=POS[r.i];if(m[n]==null)return;for(const o in m){if(o==n)continue;const x=h2[o]=h2[o]||[0,0];if(m[n]<m[o])x[0]++;else x[1]++}});const L=Object.entries(h2).map(([o,x])=>({o,w:x[0],l:x[1],t:x[0]+x[1]})).filter(x=>x.t>=8);
+const f=L.slice().sort((a,b)=>b.w/b.t-a.w/a.t||b.t-a.t)[0],k=L.slice().sort((a,b)=>b.l/b.t-a.l/a.t||b.t-a.t)[0],p=[];
+if(f&&f.w/f.t>=.6)p.push(`Freguês: <b>${E[f.o]} ${f.o}</b> (à frente em <b>${f.w}</b> de ${f.t} rodadas juntos)`);if(k&&k.l/k.t>=.4)p.push(`Carrasco: <b>${E[k.o]} ${k.o}</b> (atrás em <b>${k.l}</b> de ${k.t})`);fr=p.join("<br>")}
+let evo="";if(c.g>=10){const hh=Math.floor(mine.length/2),wr=a=>a.filter(x=>x[1]=="1").length/a.length*100,w1=wr(mine.slice(0,hh)),w2=wr(mine.slice(hh));evo=`Vitórias na 1ª metade dos jogos: <b>${w1.toFixed(0)}%</b> → na 2ª metade: <b>${w2.toFixed(0)}%</b> ${w2>w1?'<span class="up">▲ em alta</span>':w2<w1?'<span class="dn">▼ em queda</span>':""}`}
+let vd="";{const q=v=>{const a=mine.filter(x=>x[0].v==v);return[a.length,a.filter(x=>x[1]=="1").length]};const[g3,v3]=q(3),[g5,v5]=q(5);if(g3>=5&&g5>=5){const p3=v3/g3*100,p5=v5/g5*100;if(Math.abs(p3-p5)>=5)vd=`Rende mais em jogos de <b>${p3>p5?3:5} vidas</b>: <b>${Math.max(p3,p5).toFixed(0)}%</b> de vitórias, contra ${Math.min(p3,p5).toFixed(0)}% nos de ${p3>p5?5:3}.`}}
+const DS=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];let dia="";{const dd={};mine.forEach(([r,t])=>{if(t=="1"){const[a,m,y]=r.d.split("/");const w=new Date(2000+ +y,m-1,a).getDay();dd[w]=(dd[w]||0)+1}});const e=Object.entries(dd).sort((a,b)=>b[1]-a[1])[0];if(e&&c.m1>=6)dia=` · dia favorito: <b>${DS[e[0]]}</b> (${e[1]})`}
+const ob=[["📅",`Estreou em <b>${PL[n][0][0].d}</b> e esteve em <b>${c.g}</b> das ${T} rodadas (<b>${Math.round(c.g/T*100)}%</b>).${rkp(c.g,gv," em jogos")}`],
+["🥇",`Vence <b>${pc(c.m1)}%</b> das rodadas que joga · média geral ${aw.toFixed(1)}% ${up(pc(c.m1),aw)}`],
+["🏅",`Chega ao pódio em <b>${pc(c.m1+c.m2+c.m3)}%</b> das rodadas.${c.g>=5?rkp((c.m1+c.m2+c.m3)/c.g,pv," (5+ jogos)"):""}`],
+["💩",`Leva o cocôzinho em <b>${pc(c.w)}%</b> · média geral ${ac.toFixed(1)}% ${up(pc(c.w),ac,1)}`],
+["🔥",`Maior sequência: <b>${BS.w[n]||0}</b> vitória(s)${rkp(BS.w[n]||0,wv)} e <b>${BS.c[n]||0}</b> cocôzinho(s) seguidos${rkp(BS.c[n]||0,cv,"",1)}`]];
+if(mom)ob.push(["⏱️",mom]);if(fr)ob.push(["🤝",fr]);if(evo)ob.push(["📈",evo]);if(vd)ob.push(["❤️",vd]);
+if(bm)ob.push(["🗓️",`Mês mais forte: <b>${fm(bm[0])}</b> (${bm[1]} vitória${bm[1]>1?"s":""})${dia}`]);
+if(LK[5][n]||LK[3][n])ob.push(["🔒",`Cadeados: <b>${LK[5][n]||0}</b> em 5 vidas${rkp(LK[5][n]||0,l5)} e <b>${LK[3][n]||0}</b> em 3 vidas${rkp(LK[3][n]||0,l3)}`]);
+if((KM[n]||[]).length)ob.push(["👑",`KOTM em <b>${KM[n].join(", ")}</b>.${rkp(c.KC,kv)}`]);
+if((TM[n]||[]).length)ob.push(["🚽",`TOTM em <b>${TM[n].join(", ")}</b>.${rkp(c.TC,tv,"",1)}`]);
+if(c.g<8)ob.push(["⚠️","Poucos jogos até agora: as taxas ainda não são muito confiáveis."]);
+$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">${o.p}º na classificação</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}">${hv(x[1])}</span>`).join("")}</div><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
+$("ps").onchange=pr;pr();
+// abas
+const N=["📊 Classificação","🏆 Recordes","👑 Títulos","📅 Rodadas","👤 Perfis"];
+function show(i){N.forEach((_,j)=>{$("s"+j).classList.toggle("on",i==j);$("nav").children[j].classList.toggle("on",i==j)});window.scrollTo(0,0)}
+N.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>show(i);$("nav").appendChild(b)});show(0);
+</script></body></html>
