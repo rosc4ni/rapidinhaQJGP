@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>index</title>
+<title>Rapidinha QJGP</title>
 <meta name="claude:search" content="Placar da Rapidinha QJGP, jogo de pênaltis entre amigos. Classificação geral ordenável, recordes com data, títulos de King e Toilet of the Month, histórico de todas as rodadas com filtros e perfil de cada jogador. Visual de ranking esportivo para celular.">
 <style>
 :root{--bg:#fafafa;--card:#fff;--tx:#17171a;--mu:#6e6e78;--ac:#4f46e5;--bd:#e8e8ea;--gold:#d99a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -39,7 +39,7 @@ th.sel{color:var(--ac);box-shadow:inset 0 -3px var(--ac)}td.sc2{background:rgba(
 details.card summary{cursor:pointer;list-style:none}details.card summary::-webkit-details-marker{display:none}
 .ph{display:flex;justify-content:space-between;align-items:center}.cv{font-size:12px;color:var(--ac);font-weight:600}.c2,details[open] .c1{display:none}details[open] .c2{display:inline}
 .pw{font-size:13px;color:var(--mu);margin-top:2px}details[open] summary{margin-bottom:8px}
-.r1 td{background:rgba(217,154,0,.22)}.r2 td{background:rgba(148,163,184,.28)}.r3 td{background:rgba(180,110,60,.22)}.rt td{background:rgba(224,101,58,.2)}
+.r1 td{background:rgba(217,154,0,.11)}.r2 td{background:rgba(148,163,184,.14)}.r3 td{background:rgba(180,110,60,.11)}.rt td{background:rgba(224,101,58,.11)}
 .flt{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px;margin-bottom:6px}select{width:100%;padding:9px 8px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:14px}
 .rd{border-left:4px solid var(--ac)}.rh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}.rn{font-weight:800;font-size:17px;margin-right:4px}
 .ch{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:2px 9px;font-size:12px;white-space:nowrap}
@@ -55,6 +55,9 @@ details.card summary{cursor:pointer;list-style:none}details.card summary::-webki
 nav{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:8px 10px;overflow:visible}nav button{flex:none;padding:6px 2px;border-radius:14px;font-size:11px;line-height:1.25;display:flex;flex-direction:column;align-items:center;gap:1px;min-width:0}.ni{font-size:19px}.how{padding-left:18px;margin:10px 0 0}.how li{margin:7px 0;font-size:13.5px}
 div.how{padding-left:0}.hg{font-weight:700;font-size:13.5px;margin:12px 0 0}.how ul{padding-left:18px;margin:2px 0}
 .pl{cursor:pointer;color:inherit;text-decoration:none}.pl:active{opacity:.6}
+select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;text-overflow:ellipsis}.lkr{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:12px;color:var(--mu)}.lkr span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.sw{width:12px;height:12px;border-radius:4px;display:inline-block}
+.pt{min-width:0!important}.pt th,.pt td{padding:7px 3px;font-size:13px}.pt th:first-child,.pt td:first-child{padding-left:6px}.pt td.n{padding-left:5px}.st1,.st2{position:static;box-shadow:none;min-width:0}.tien{background:var(--card);border:1px dashed var(--bd);border-radius:12px;padding:8px 12px;font-size:12.5px;color:var(--mu);margin-bottom:8px}
+table.pt{table-layout:fixed;width:100%;font-size:var(--tfs,13px)}table.pt th,table.pt td{padding:7px 1px;font-size:inherit;text-align:center;overflow:hidden;white-space:nowrap}table.pt th.n,table.pt td.n{text-align:left;padding-left:4px}table.pt th{position:relative}th.sel::after{content:"▾";position:absolute;right:0;bottom:2px;font-size:9px}th.sel.asc::after{content:"▴"}
 </style></head><body>
 <header><h1>Rapidinha <span>QJGP</span></h1><div class="hs" id="hs"></div></header>
 <nav id="nav"></nav>
@@ -63,7 +66,6 @@ div.how{padding-left:0}.hg{font-weight:700;font-size:13.5px;margin:12px 0 0}.how
 <details class="card"><summary><div class="ph"><b>💡 Como usar o site</b><span class="cv"><span class="c1">abrir ▸</span><span class="c2">fechar ▾</span></span></div></summary><div class="how">
 <div class="hg">📊 Aba Tabela</div><ul>
 <li>Toque no título de uma coluna para <b>ordenar</b>. Toque de novo para inverter e em # ou Jogador para voltar à ordem oficial. A colocação oficial fica sempre fixa à esquerda.</li>
-<li>Deslize a tabela para o lado para ver todas as colunas (a colocação e o nome ficam parados).</li>
 <li>Em <b>qualquer lugar do site</b>, toque no nome de um jogador para abrir o perfil dele.</li>
 <li>A tabela do <b>período atual</b> fica acima da geral: ouro, prata e bronze para o pódio e laranja para o último.</li>
 <li>A legenda e os critérios de desempate ficam no fim da página.</li></ul>
@@ -85,7 +87,8 @@ div.how{padding-left:0}.hg{font-weight:700;font-size:13.5px;margin:12px 0 0}.how
 <li>Salve o link nos favoritos ou na tela inicial. O site se atualiza a cada rodada nova, é só recarregar.</li></ul></div></details>
 <div id="cur"></div>
 <h2>🏆 Classificação geral</h2>
-<div class="card sc"><table id="tb"></table></div>
+<div class="card"><div class="sc" id="tb"></div></div>
+<div id="tn"></div>
 <p class="note">Toque no título de uma coluna para ordenar (a colocação oficial fica sempre ao lado). Toque num nome para ver o perfil.</p>
 <div class="card lg"><b>🏷️ Legenda</b><div class="lgt">Tabela</div><div class="lgg"><div><span>📊</span>Jogos disputados</div><div><span>🥇</span>Campeão</div><div><span>🥈</span>Vice</div><div><span>🥉</span>Terceiro</div><div><span>💩</span>Pior da rodada</div><div><span>✳️</span>Derrota especial</div><div><span>🔻</span>Confirmou e faltou</div><div><span>👑</span>KOTM (King of the Month)</div><div><span>🚽</span>TOTM (Toilet of the Month)</div></div><div class="lgt">Rodadas</div><div class="lgg"><div><span>🔒</span>Sem sofrer gol</div><div><span>⚽</span>Recorde de gols</div><div><span>🎖️</span>Recorde de vitórias seguidas</div><div><span>🧻</span>Recorde de cocôzinhos seguidos</div><div><span>💨</span>Sem posição (empate)</div></div></div>
 <div class="card"><b>⚖️ Critérios de desempate</b><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>+💨</span><span>–💩</span><span>–🔻</span><span>–✳️</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor.</p></div>
@@ -219,40 +222,49 @@ $("rec").innerHTML=`<div class="tiles">${REC.map(r=>`<div class="tile"><div clas
 // cabeçalho
 $("hs").innerHTML=`<span>📅 ${R.length} rodadas</span><span>👥 ${NAMES.length} jogadores</span><span>🕒 última: ${R[R.length-1].d}</span>`;
 // classificação ordenável
-const COLS=[["g","📊"],["m1","🥇"],["m2","🥈"],["m3","🥉"],["w","💩"],["a","✳️"],["x","🔻"],["KC","👑"],["TC","🚽"]];
+const TCOLS=[["g","📊"],["m1","🥇"],["m2","🥈"],["m3","🥉"],["w","💩"],["a","✳️"],["x","🔻"]];
+const TCG='<colgroup><col style="width:2.3em"><col><col span="7" style="width:2em"></colgroup>';
+const mkT=(L,o)=>`<table class="pt">${TCG}<tr><th${o.hd?' onclick="srt(0)"':""}>#</th><th class="n"${o.hd?' onclick="srt(0)"':""}>Jogador</th>${TCOLS.map(([k,h])=>`<th class="${o.sc==k?"sel"+(o.sd<0?" asc":""):""}"${o.hd?` onclick="srt('${k}')"`:""}>${h}</th>`).join("")}</tr>${L.map(r=>`<tr class="${r.cls||""}"><td>${r.p}º</td><td class="n">${nl(r.n)}</td>${TCOLS.map(([k])=>`<td${o.sc==k?' class="sc2"':""}>${r.c[k]||"-"}</td>`).join("")}</tr>`).join("")}</table>`;
+const pcls=(o,p)=>p.bot.includes(o.n)?"rt":o.p==1?"r1":o.p==2?"r2":o.p==3?"r3":"";
+const ptab=p=>`<div class="sc">${mkT(p.L.map(o=>({n:o.n,c:o.c,p:o.p,cls:pcls(o,p)})),{})}</div>`;
 let SC=null,SD=1;
 function srt(k){if(!k||k==SC&&SD<0){SC=null;SD=1}else if(k==SC)SD=-1;else{SC=k;SD=1}tb()}
-function tb(){const L=GL.slice();if(SC)L.sort((a,b)=>(b.c[SC]-a.c[SC])*SD);
-$("tb").innerHTML=`<tr><th class="st1" onclick="srt(0)">#</th><th class="n st2" onclick="srt(0)">Jogador</th>${COLS.map(([k,h])=>`<th class="${SC==k?"sel":""}" onclick="srt('${k}')">${h}${SC==k?(SD>0?"▾":"▴"):""}</th>`).join("")}</tr>`+L.map(o=>`<tr><td class="st1">${o.p}º</td><td class="n st2">${nl(o.n)}</td>${COLS.map(([k])=>`<td${SC==k?' class="sc2"':""}>${o.c[k]||"-"}</td>`).join("")}</tr>`).join("")}
+function tb(){const L=GL.slice();if(SC)L.sort((a,b)=>(b.c[SC]-a.c[SC])*SD);$("tb").innerHTML=mkT(L,{hd:1,sc:SC,sd:SD})}
+// tamanho da letra das tabelas: ajustado ao maior nome de todo o site
+function fitT(){try{const sp=document.createElement("span");sp.style.cssText="position:absolute;visibility:hidden;white-space:nowrap;left:-9999px;font:600 100px system-ui,-apple-system,Segoe UI,Roboto,sans-serif";document.body.appendChild(sp);let m=0;NAMES.forEach(n=>{sp.textContent=E[n]+" "+n;m=Math.max(m,sp.getBoundingClientRect().width)});document.body.removeChild(sp);const W=Math.min(document.documentElement.clientWidth,760)-50,em=2.3+14+m/100+1;document.documentElement.style.setProperty("--tfs",Math.max(10,Math.min(16,Math.floor(W/em*10)/10))+"px")}catch(e){}}
+fitT();try{window.addEventListener("resize",fitT)}catch(e){}
 tb();
+{let out=[],i=0;const key=c=>pk(c).join()+","+c.RW+","+c.RC;while(i<GL.length){let j=i;while(j+1<GL.length&&key(GL[j+1].c)==key(GL[i].c))j++;const g=GL.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}
+$("tn").innerHTML=out.map(g=>`<div class="tien">⚖️ <b>Desempate por KOTM/TOTM:</b> ${g.map(o=>`${nl(o.n)} <b>${o.p}º</b> (👑 ${o.c.KC} · 🚽 ${o.c.TC})`).join(" · ")}<br>Iguais em toda a tabela, foram separados pelos títulos: mais 👑 KOTM é melhor e mais 🚽 TOTM é pior.</div>`).join("")}
 // títulos
 const rk=M=>Object.entries(M).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>`<div class="tr"><div class="trh"><b class="bn">${l.length}</b><span>${nl(n)}</span></div><div class="chips">${l.map(x=>`<i>${x}</i>`).join("")}</div></div>`).join("");
 $("kk").innerHTML=rk(KM);$("tt2").innerHTML=rk(TM);
 $("per").innerHTML=PR.slice().reverse().map(p=>{const sub=!p.rs.length?"Não houve disputa":p.open?`Em disputa · parcial: 👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`:`👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`;
-const body=p.rs.length?`<div class="sc"><table><tr><th>#</th><th class="n">Jogador</th><th>📊</th><th>🥇</th><th>🥈</th><th>🥉</th><th>💩</th><th>✳️</th><th>🔻</th></tr>${p.L.map(o=>`<tr class="${p.bot.includes(o.n)?"rt":o.p==1?"r1":o.p==2?"r2":o.p==3?"r3":""}"><td>${o.p}º</td><td class="n">${nl(o.n)}</td><td>${o.c.g}</td><td>${o.c.m1}</td><td>${o.c.m2}</td><td>${o.c.m3}</td><td>${o.c.w}</td><td>${o.c.a}</td><td>${o.c.x}</td></tr>`).join("")}</table></div>`:`<p class="note">Sem rodadas nesse período.</p>`;
+const body=p.rs.length?ptab(p):`<p class="note">Sem rodadas nesse período.</p>`;
 return`<details class="card"><summary><div class="ph"><b>${p.l}</b><span class="cv"><span class="c1">clique para ver ▸</span><span class="c2">fechar ▾</span></span></div><div class="pw">${sub}</div></summary>${body}</details>`}).join("");
-const ptab=p=>`<div class="sc"><table><tr><th>#</th><th class="n">Jogador</th><th>📊</th><th>🥇</th><th>🥈</th><th>🥉</th><th>💩</th><th>✳️</th><th>🔻</th></tr>${p.L.map(o=>`<tr class="${p.bot.includes(o.n)?"rt":o.p==1?"r1":o.p==2?"r2":o.p==3?"r3":""}"><td>${o.p}º</td><td class="n">${nl(o.n)}</td><td>${o.c.g}</td><td>${o.c.m1}</td><td>${o.c.m2}</td><td>${o.c.m3}</td><td>${o.c.w}</td><td>${o.c.a}</td><td>${o.c.x}</td></tr>`).join("")}</table></div>`;
-{const p=[...PR].reverse().find(x=>x.rs.length);if(p)$("cur").innerHTML=`<div class="card"><b>📍 Período atual · ${p.l}</b> <span class="mu">${p.open?"(em disputa)":"(encerrado)"}</span>${ptab(p)}<p class="note">Ouro, prata e bronze: pódio do período · laranja: último colocado.</p></div>`}
+{const p=[...PR].reverse().find(x=>x.rs.length);if(p)$("cur").innerHTML=`<div class="card"><b>📍 Período atual · ${p.l}</b> <span class="mu">${p.open?"(em disputa)":"(encerrado)"}</span>${ptab(p)}<div class="lkr"><span><i class="sw" style="background:rgba(217,154,0,.5)"></i>👑 KOTM · 1º do mês</span><span><i class="sw" style="background:rgba(148,163,184,.6)"></i>🥈 2º · pódio do mês</span><span><i class="sw" style="background:rgba(180,110,60,.55)"></i>🥉 3º · pódio do mês</span><span><i class="sw" style="background:rgba(224,101,58,.55)"></i>🚽 TOTM · último do mês</span></div></div>`}
 // rodadas
 const ln=(p,r,pre,hp)=>{const n=bn(p),f=(FL[r.i]||{})[n]||[];return`<div class="l${n==hp?" hl":""}">${pre} ${nl(n)}${has(p,"*")?" ✳️":""}${has(p,"🔒")?" 🔒":""}${has(p,"⚽")?" ⚽":""}${f.map(e=>" "+e).join("")}</div>`};
 const card=(r,hp)=>{let k=nT(r);const P=[],O=[];r.o.forEach(p=>{if(p[0]=="~"){P.push(ln(p,r,"💨",hp));return}k++;(k<4?P:O).push(ln(p,r,["🥇","🥈","🥉"][k-1]||k+"º",hp))});
 const g=a=>a.length?`<div class="grp">${a.join("")}</div>`:"";
 return`<div class="card rd" style="border-left-color:hsl(${(+r.d.split("/")[1]-1)*30},70%,55%)"><div class="rh"><span class="rn">${r.i}ª rodada</span><span class="ch">📅 ${r.d}</span><span class="ch">📍 ${r.loc}</span><span class="ch">❤️ ${r.v} vidas</span></div>${ANUL[r.i]?`<div class="anul">⚠️ Rodada anulada: ${ANUL[r.i]}</div>`:""}${g(P)}${g(O)}${g([ln(r.w,r,"💩",hp)])}${g(r.x.map(n=>ln(n,r,"🔻",hp)))}</div>`};
 function rd(){const p=$("fp").value,l=$("fl").value,v=$("fv").value;const L=R.slice().reverse().filter(r=>(!p||[...r.o.map(bn),bn(r.w),...r.x].includes(p))&&(!l||r.loc==l)&&(!v||r.v==v));
-$("cnt").textContent=`Mostrando ${L.length} de ${R.length} rodadas`;$("rds").innerHTML=L.map(r=>card(r,p)).join("")||'<p class="note">Nada encontrado.</p>'}
+$("cnt").textContent=`Mostrando ${L.length} de ${R.length} rodadas${p||l||v?" · para limpar um filtro, escolha o título dele (Jogador, Local ou Vidas)":""}`;$("rds").innerHTML=L.map(r=>card(r,p)).join("")||'<p class="note">Nada encontrado.</p>'}
 const opt=(a,t)=>`<option value="">${t}</option>`+a.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join("");
-$("fp").innerHTML=opt(GL.map(o=>[o.n,E[o.n]+" "+o.n]),"Todos os jogadores");
-$("fl").innerHTML=opt([...new Set(R.map(r=>r.loc))].map(x=>[x,x]),"Todos os locais");
-$("fv").innerHTML=opt([...new Set(R.map(r=>r.v))].sort().map(x=>[x,x+" vidas"]),"Todas as vidas");
+$("fp").innerHTML=opt(GL.map(o=>[o.n,E[o.n]+" "+o.n]),"Jogador");
+$("fl").innerHTML=opt([...new Set(R.map(r=>r.loc))].map(x=>[x,x]),"Local");
+$("fv").innerHTML=opt([...new Set(R.map(r=>r.v))].sort().map(x=>[x,x+" vidas"]),"Vidas");
 ["fp","fl","fv"].forEach(i=>$(i).onchange=rd);rd();
 // perfis
 const PL={};NAMES.forEach(n=>PL[n]=[]);
 R.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const n=bn(p);if(p[0]=="~")PL[n].push([r,"d"]);else{k++;PL[n].push([r,""+k])}});PL[bn(r.w)].push([r,"w"]);r.x.forEach(n=>PL[n].push([r,"x"]))});
 const POS={};R.forEach(r=>{const m={};let k=nT(r);r.o.forEach(p=>{if(p[0]!="~"){k++;m[bn(p)]=k}});m[bn(r.w)]=k+1;POS[r.i]=m});
-$("ps").innerHTML=GL.map(o=>`<option value="${o.n}">${E[o.n]} ${o.n}</option>`).join("");
+$("ps").innerHTML='<option value="">Selecione um jogador</option>'+GL.map(o=>`<option value="${o.n}">${E[o.n]} ${o.n}</option>`).join("");
+const FCH="Toque numa bolinha para ver a rodada e a data.";
 function fci(t){$("fci").textContent=t}
+document.addEventListener("click",e=>{if(!(e.target.closest&&e.target.closest(".fc"))){const x=$("fci");if(x)x.textContent=FCH}});
 function pf(n){show(4);$("ps").value=n;pr()}
-function pr(){const n=$("ps").value||GL[0].n,o=GL.find(o=>o.n==n),c=o.c,T=R.length,sg=GL.reduce((a,o)=>a+o.c.g,0);
+function pr(){const n=$("ps").value;if(!n){$("pf").innerHTML='<p class="note">Escolha um jogador na lista acima ou toque no nome dele em qualquer lugar do site.</p>';return}const o=GL.find(o=>o.n==n),c=o.c,T=R.length,cp=[...PR].reverse().find(x=>x.rs.length),cpo=cp&&cp.L.find(x=>x.n==n),sg=GL.reduce((a,o)=>a+o.c.g,0);
 const aw=GL.reduce((a,o)=>a+o.c.m1,0)/sg*100,ac=GL.reduce((a,o)=>a+o.c.w,0)/sg*100,pc=x=>c.g?Math.round(x/c.g*1000)/10:0;
 const H={1:"🥇",2:"🥈",3:"🥉",w:"💩",x:"🔻",d:"💨"},hv=x=>H[x]||x+"º",hc=x=>/^[123]$/.test(x)?"f"+x:/^\d+$/.test(x)?"fm":"f"+x,ls=PL[n].slice(-10);
 const mm={};PL[n].forEach(([r,t])=>{if(t=="1"){const k=r.d.slice(3);mm[k]=(mm[k]||0)+1}});const bm=Object.entries(mm).sort((a,b)=>b[1]-a[1])[0];
@@ -280,7 +292,7 @@ if(LK[5][n]||LK[3][n])ob.push(["🔒",`Cadeados: <b>${LK[5][n]||0}</b> em 5 vida
 if((KM[n]||[]).length)ob.push(["👑",`KOTM em <b>${KM[n].join(", ")}</b>.${rkp(c.KC,kv)}`]);
 if((TM[n]||[]).length)ob.push(["🚽",`TOTM em <b>${TM[n].join(", ")}</b>.${rkp(c.TC,tv,"",1)}`]);
 if(c.g<8)ob.push(["⚠️","Poucos jogos até agora: as taxas ainda não são muito confiáveis."]);
-$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">${o.p}º na classificação</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}" onclick="fci(this.title)">${hv(x[1])}</span>`).join("")}</div><p class="note" id="fci">Toque numa bolinha para ver a rodada e a data.</p><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
+$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">🏆 <b>${o.p}º</b> na classificação geral</div><div class="mu">📍 ${cpo?`<b>${cpo.p}º</b> em ${cp.l}${cp.open?" (em disputa)":""}`:`não jogou em ${cp?cp.l:"—"}`}</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}" onclick="fci(this.title)">${hv(x[1])}</span>`).join("")}</div><p class="note" id="fci">Toque numa bolinha para ver a rodada e a data.</p><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
 $("ps").onchange=pr;pr();
 // abas
 const N=["📊 Tabela","🏆 Recordes","👑 Títulos","📅 Rodadas","👤 Perfis"];
