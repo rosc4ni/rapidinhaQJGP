@@ -58,6 +58,7 @@ div.how{padding-left:0}.hg{font-weight:700;font-size:13.5px;margin:12px 0 0}.how
 select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;text-overflow:ellipsis}.lkr{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:12px;color:var(--mu)}.lkr span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.sw{width:12px;height:12px;border-radius:4px;display:inline-block}
 .pt{min-width:0!important}.pt th,.pt td{padding:7px 3px;font-size:13px}.pt th:first-child,.pt td:first-child{padding-left:6px}.pt td.n{padding-left:5px}.st1,.st2{position:static;box-shadow:none;min-width:0}.tien{background:var(--card);border:1px dashed var(--bd);border-radius:12px;padding:8px 12px;font-size:12.5px;color:var(--mu);margin-bottom:8px}
 table.pt{table-layout:fixed;width:100%;font-size:var(--tfs,13px)}table.pt th,table.pt td{padding:7px 1px;font-size:inherit;text-align:center;overflow:hidden;white-space:nowrap}table.pt th.n,table.pt td.n{text-align:left;padding-left:4px}table.pt th{position:relative}th.sel::after{content:"▾";position:absolute;right:0;bottom:2px;font-size:9px}th.sel.asc::after{content:"▴"}
+.tien{padding:10px 12px}.tih{font-weight:700;font-size:13px;color:var(--tx);margin-bottom:4px}.tir{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--bd);color:var(--tx);font-size:13px}.tir .tp{min-width:34px;font-weight:700}.tir .tnm{flex:1;white-space:nowrap;font-weight:600}.tir .tc{color:var(--mu);white-space:nowrap}.tic{margin-top:6px;font-size:11.5px;color:var(--mu)}
 </style></head><body>
 <header><h1>Rapidinha <span>QJGP</span></h1><div class="hs" id="hs"></div></header>
 <nav id="nav"></nav>
@@ -67,13 +68,15 @@ table.pt{table-layout:fixed;width:100%;font-size:var(--tfs,13px)}table.pt th,tab
 <div class="hg">📊 Aba Tabela</div><ul>
 <li>Toque no título de uma coluna para <b>ordenar</b>. Toque de novo para inverter e em # ou Jogador para voltar à ordem oficial. A colocação oficial fica sempre fixa à esquerda.</li>
 <li>Em <b>qualquer lugar do site</b>, toque no nome de um jogador para abrir o perfil dele.</li>
-<li>A tabela do <b>período atual</b> fica acima da geral: ouro, prata e bronze para o pódio e laranja para o último.</li>
+<li>O <b>campeonato atual</b> fica acima da geral: ouro, prata e bronze para o pódio e laranja para o último. 👑 KOTM é o campeão e 🚽 TOTM é o último.</li>
+<li>Se jogadores ficarem iguais na tabela, o desempate por títulos aparece logo abaixo dela.</li>
 <li>A legenda e os critérios de desempate ficam no fim da página.</li></ul>
-<div class="hg">🏆 Aba Recordes</div><ul>
-<li>Cada quadrado mostra o recorde, quem o tem e a data. Se houver empate, aparecem todos os recordistas.</li></ul>
-<div class="hg">👑 Aba Títulos</div><ul>
-<li>KOTM é o 1º da tabela do mês e TOTM é o último. Os números mostram quantos títulos cada um tem e em quais meses.</li>
-<li>Toque numa linha do histórico (por exemplo DEZ/24) para <b>abrir a tabela daquele período</b>.</li></ul>
+<div class="hg">🏆 Aba Campeonatos</div><ul>
+<li>Cada mês (ou grupo de meses, como MAR-JUN e AGO-NOV) é um campeonato. O mais recente fica aberto no topo.</li>
+<li>Toque num campeonato para <b>abrir ou fechar a classificação</b> dele.</li></ul>
+<div class="hg">🏛️ Aba Hall da Fama</div><ul>
+<li>Recordes: cada quadrado mostra o recorde, quem o tem e a data. Se houver empate, aparecem todos os recordistas.</li>
+<li>Títulos: ranking de quem mais foi KOTM e TOTM, com os meses de cada título.</li></ul>
 <div class="hg">📅 Aba Rodadas</div><ul>
 <li>Use os 3 filtros do topo (jogador, local e vidas). Dá para combinar, e o jogador filtrado fica em destaque.</li>
 <li>A barra colorida do card muda a cada mês.</li>
@@ -90,11 +93,11 @@ table.pt{table-layout:fixed;width:100%;font-size:var(--tfs,13px)}table.pt th,tab
 <div class="card"><div class="sc" id="tb"></div></div>
 <div id="tn"></div>
 <p class="note">Toque no título de uma coluna para ordenar (a colocação oficial fica sempre ao lado). Toque num nome para ver o perfil.</p>
-<div class="card lg"><b>🏷️ Legenda</b><div class="lgt">Tabela</div><div class="lgg"><div><span>📊</span>Jogos disputados</div><div><span>🥇</span>Campeão</div><div><span>🥈</span>Vice</div><div><span>🥉</span>Terceiro</div><div><span>💩</span>Pior da rodada</div><div><span>✳️</span>Derrota especial</div><div><span>🔻</span>Confirmou e faltou</div><div><span>👑</span>KOTM (King of the Month)</div><div><span>🚽</span>TOTM (Toilet of the Month)</div></div><div class="lgt">Rodadas</div><div class="lgg"><div><span>🔒</span>Sem sofrer gol</div><div><span>⚽</span>Recorde de gols</div><div><span>🎖️</span>Recorde de vitórias seguidas</div><div><span>🧻</span>Recorde de cocôzinhos seguidos</div><div><span>💨</span>Sem posição (empate)</div></div></div>
-<div class="card"><b>⚖️ Critérios de desempate</b><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>+💨</span><span>–💩</span><span>–🔻</span><span>–✳️</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor.</p></div>
+<div class="card lg"><b>🏷️ Legenda</b><div class="lgt">Tabela</div><div class="lgg"><div><span>📊</span>Jogos disputados</div><div><span>🥇</span>Campeão</div><div><span>🥈</span>Vice</div><div><span>🥉</span>Terceiro</div><div><span>💩</span>Pior da rodada</div><div><span>✳️</span>Derrota especial</div><div><span>🔻</span>Confirmou e faltou</div></div><div class="lgt">Rodadas</div><div class="lgg"><div><span>🔒</span>Sem sofrer gol</div><div><span>⚽</span>Recorde de gols</div><div><span>🎖️</span>Recorde de vitórias seguidas</div><div><span>🧻</span>Recorde de cocôzinhos seguidos</div><div><span>💨</span>Sem posição (empate)</div></div></div>
+<div class="card"><b>⚖️ Critérios de desempate</b><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>–💩</span><span>–✳️</span><span>–🔻</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor.</p></div>
 </section>
-<section id="s1"><div id="rec"></div><p class="note">Os recordes são calculados sozinhos a partir das rodadas (exceto gols num jogo, que são anotados). A data é o dia em que o recorde foi alcançado.</p></section>
-<section id="s2"><div class="two"><div class="card"><h3>👑 King of the Month · KOTM</h3><div id="kk"></div></div><div class="card"><h3>🚽 Toilet of the Month · TOTM</h3><div id="tt2"></div></div></div><h2>📖 Histórico por período</h2><div id="per"></div></section>
+<section id="s1"><p class="note">Cada campeonato vale um período fixo (JAN, FEV, MAR-JUN, JUL, AGO-NOV e DEZ). 👑 KOTM é o campeão e 🚽 TOTM é o último.</p><div id="per"></div></section>
+<section id="s2"><h2>🏆 Recordes</h2><div id="rec"></div><p class="note">Os recordes são calculados sozinhos a partir das rodadas (exceto gols num jogo, que são anotados). A data é o dia em que o recorde foi alcançado.</p><h2>👑 Títulos dos campeonatos</h2><div class="two"><div class="card"><h3>👑 King of the Month · KOTM</h3><div id="kk"></div></div><div class="card"><h3>🚽 Toilet of the Month · TOTM</h3><div id="tt2"></div></div></div></section>
 <section id="s3"><div class="flt"><select id="fp"></select><select id="fl"></select><select id="fv"></select></div><p class="note" id="cnt"></p><div id="rds"></div></section>
 <section id="s4"><select id="ps" style="margin-bottom:10px"></select><div id="pf"></div></section>
 </main>
@@ -195,7 +198,7 @@ const cmp=(a,b)=>{for(let i=0;i<a.length;i++)if(a[i]!=b[i])return b[i]-a[i];retu
 function stats(rs){const s={};const g=n=>s[n]=s[n]||{g:0,m1:0,m2:0,m3:0,d:0,w:0,a:0,x:0,L:0,G:0};
 rs.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const c=g(bn(p));c.g++;if(has(p,"*"))c.a++;if(has(p,"🔒"))c.L++;if(has(p,"⚽"))c.G++;if(p[0]=="~")c.d++;else{k++;if(k<4)c["m"+k]++}});
 const c=g(bn(r.w));c.g++;c.w++;if(has(r.w,"*"))c.a++;r.x.forEach(n=>{const c=g(n);c.g++;c.x++})});return s}
-const pk=c=>[c.m1,c.m2,c.m3,c.d,-c.w,-c.x,-c.a,c.g,c.L,c.G];
+const pk=c=>[c.m1,c.m2,c.m3,-c.w,-c.a,-c.x,c.g,c.L,c.G];
 function rank(s,kf){const L=Object.entries(s).map(([n,c])=>({n,c,k:kf(c)})).sort((a,b)=>cmp(a.k,b.k));L.forEach((o,i)=>o.p=i&&!cmp(o.k,L[i-1].k)?L[i-1].p:i+1);return L}
 // sequências (só contam as rodadas em que o jogador esteve; faltar não zera) e marcações automáticas de recorde
 const FL={},BS={w:{},c:{}},BD={w:{},c:{}};
@@ -235,14 +238,14 @@ function fitT(){try{const sp=document.createElement("span");sp.style.cssText="po
 fitT();try{window.addEventListener("resize",fitT)}catch(e){}
 tb();
 {let out=[],i=0;const key=c=>pk(c).join()+","+c.RW+","+c.RC;while(i<GL.length){let j=i;while(j+1<GL.length&&key(GL[j+1].c)==key(GL[i].c))j++;const g=GL.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}
-$("tn").innerHTML=out.map(g=>`<div class="tien">⚖️ <b>Desempate por KOTM/TOTM:</b> ${g.map(o=>`${nl(o.n)} <b>${o.p}º</b> (👑 ${o.c.KC} · 🚽 ${o.c.TC})`).join(" · ")}<br>Iguais em toda a tabela, foram separados pelos títulos: mais 👑 KOTM é melhor e mais 🚽 TOTM é pior.</div>`).join("")}
+$("tn").innerHTML=out.map(g=>`<div class="tien"><div class="tih">⚖️ Desempate por títulos de campeonato</div>${g.map(o=>`<div class="tir"><span class="tp">${o.p}º</span><span class="tnm">${nl(o.n)}</span><span class="tc">👑 ${o.c.KC} · 🚽 ${o.c.TC}</span></div>`).join("")}<div class="tic">Estes jogadores estão iguais em toda a tabela. Fica à frente quem tem mais 👑 KOTM (campeão do mês) e, se ainda empatar, quem tem menos 🚽 TOTM (último do mês).</div></div>`).join("")}
 // títulos
 const rk=M=>Object.entries(M).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>`<div class="tr"><div class="trh"><b class="bn">${l.length}</b><span>${nl(n)}</span></div><div class="chips">${l.map(x=>`<i>${x}</i>`).join("")}</div></div>`).join("");
 $("kk").innerHTML=rk(KM);$("tt2").innerHTML=rk(TM);
-$("per").innerHTML=PR.slice().reverse().map(p=>{const sub=!p.rs.length?"Não houve disputa":p.open?`Em disputa · parcial: 👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`:`👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`;
-const body=p.rs.length?ptab(p):`<p class="note">Sem rodadas nesse período.</p>`;
-return`<details class="card"><summary><div class="ph"><b>${p.l}</b><span class="cv"><span class="c1">clique para ver ▸</span><span class="c2">fechar ▾</span></span></div><div class="pw">${sub}</div></summary>${body}</details>`}).join("");
-{const p=[...PR].reverse().find(x=>x.rs.length);if(p)$("cur").innerHTML=`<div class="card"><b>📍 Período atual · ${p.l}</b> <span class="mu">${p.open?"(em disputa)":"(encerrado)"}</span>${ptab(p)}<div class="lkr"><span><i class="sw" style="background:rgba(217,154,0,.5)"></i>👑 KOTM · 1º do mês</span><span><i class="sw" style="background:rgba(148,163,184,.6)"></i>🥈 2º · pódio do mês</span><span><i class="sw" style="background:rgba(180,110,60,.55)"></i>🥉 3º · pódio do mês</span><span><i class="sw" style="background:rgba(224,101,58,.55)"></i>🚽 TOTM · último do mês</span></div></div>`}
+$("per").innerHTML=PR.slice().reverse().map((p,ix)=>{const sub=!p.rs.length?"Não houve disputa":p.open?`Em disputa · parcial: 👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`:`👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`;
+const body=p.rs.length?ptab(p):`<p class="note">Sem rodadas nesse campeonato.</p>`;
+return`<details class="card"${ix==0?" open":""}><summary><div class="ph"><b>🏆 ${p.l}</b><span class="cv"><span class="c1">clique para ver ▸</span><span class="c2">fechar ▾</span></span></div><div class="pw">${sub}</div></summary>${body}</details>`}).join("");
+{const p=[...PR].reverse().find(x=>x.rs.length);if(p)$("cur").innerHTML=`<div class="card"><b>📍 Campeonato atual · ${p.l}</b> <span class="mu">${p.open?"(em disputa)":"(encerrado)"}</span>${ptab(p)}<div class="lkr"><span><i class="sw" style="background:rgba(217,154,0,.5)"></i>👑 KOTM · campeão</span><span><i class="sw" style="background:rgba(148,163,184,.6)"></i>🥈 2º · pódio</span><span><i class="sw" style="background:rgba(180,110,60,.55)"></i>🥉 3º · pódio</span><span><i class="sw" style="background:rgba(224,101,58,.55)"></i>🚽 TOTM · último</span></div></div>`}
 // rodadas
 const ln=(p,r,pre,hp)=>{const n=bn(p),f=(FL[r.i]||{})[n]||[];return`<div class="l${n==hp?" hl":""}">${pre} ${nl(n)}${has(p,"*")?" ✳️":""}${has(p,"🔒")?" 🔒":""}${has(p,"⚽")?" ⚽":""}${f.map(e=>" "+e).join("")}</div>`};
 const card=(r,hp)=>{let k=nT(r);const P=[],O=[];r.o.forEach(p=>{if(p[0]=="~"){P.push(ln(p,r,"💨",hp));return}k++;(k<4?P:O).push(ln(p,r,["🥇","🥈","🥉"][k-1]||k+"º",hp))});
@@ -292,10 +295,10 @@ if(LK[5][n]||LK[3][n])ob.push(["🔒",`Cadeados: <b>${LK[5][n]||0}</b> em 5 vida
 if((KM[n]||[]).length)ob.push(["👑",`KOTM em <b>${KM[n].join(", ")}</b>.${rkp(c.KC,kv)}`]);
 if((TM[n]||[]).length)ob.push(["🚽",`TOTM em <b>${TM[n].join(", ")}</b>.${rkp(c.TC,tv,"",1)}`]);
 if(c.g<8)ob.push(["⚠️","Poucos jogos até agora: as taxas ainda não são muito confiáveis."]);
-$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">🏆 <b>${o.p}º</b> na classificação geral</div><div class="mu">📍 ${cpo?`<b>${cpo.p}º</b> em ${cp.l}${cp.open?" (em disputa)":""}`:`não jogou em ${cp?cp.l:"—"}`}</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}" onclick="fci(this.title)">${hv(x[1])}</span>`).join("")}</div><p class="note" id="fci">Toque numa bolinha para ver a rodada e a data.</p><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
+$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">🏆 <b>${o.p}º</b> na classificação geral</div><div class="mu">📍 ${cpo?`<b>${cpo.p}º</b> no campeonato ${cp.l}${cp.open?" (em disputa)":""}`:`não jogou no campeonato ${cp?cp.l:"—"}`}</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}" onclick="fci(this.title)">${hv(x[1])}</span>`).join("")}</div><p class="note" id="fci">Toque numa bolinha para ver a rodada e a data.</p><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
 $("ps").onchange=pr;pr();
 // abas
-const N=["📊 Tabela","🏆 Recordes","👑 Títulos","📅 Rodadas","👤 Perfis"];
+const N=["📊 Tabela","🏆 Campeonatos","🏛️ Hall da Fama","📅 Rodadas","👤 Perfis"];
 function show(i){N.forEach((_,j)=>{$("s"+j).classList.toggle("on",i==j);$("nav").children[j].classList.toggle("on",i==j)});window.scrollTo(0,0)}
 N.forEach((t,i)=>{const b=document.createElement("button");const[e,...l]=t.split(" ");b.innerHTML=`<span class="ni">${e}</span>${l.join(" ")}`;b.onclick=()=>show(i);$("nav").appendChild(b)});show(0);
 </script></body></html>
