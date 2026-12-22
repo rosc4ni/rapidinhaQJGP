@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rapidinha QJGP</title>
+<title>index</title>
 <meta name="claude:search" content="Placar da Rapidinha QJGP, jogo de pênaltis entre amigos. Classificação geral ordenável, recordes com data, títulos de King e Toilet of the Month, histórico de todas as rodadas com filtros e perfil de cada jogador. Visual de ranking esportivo para celular.">
 <style>
 :root{--bg:#fafafa;--card:#fff;--tx:#17171a;--mu:#6e6e78;--ac:#4f46e5;--bd:#e8e8ea;--gold:#d99a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -206,7 +206,8 @@ const R=`06/12/24|5||Roscani,Bernardo,Pedrinho,Ponês|Lambari
 22/07/26|5||Castro,Pedrinho,Fernando*|Roscani
 28/07/26|5||Castro,Roscani,Fernando|Pedrinho*
 02/11/26|3||Ramon🔒,Fernando🔒,Biel,Pedrinho,Roscani,Castro,Rufles,Bernardo,Tirolo,Thanos|João Matheus
-16/12/26|3||Ponês🔒,Jorjão🔒,Rufles|Roscani|Bernardo`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
+16/12/26|3||Ponês🔒,Jorjão🔒,Rufles|Roscani|Bernardo
+22/12/26|5||Fernando,Pedrinho,Roscani,Ramon,Rufles*|Bernardo`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
 const ANUL={53:"a bola furou"};
 const GOALS={5:[["Roscani",13,"13/12/25"]],3:[["Roscani",8,"01/05/25"]]};
 const GR=new Set(Object.values(GOALS).flatMap(a=>a.map(x=>x[0]+"|"+x[2])));
@@ -310,7 +311,7 @@ const wv=NAMES.map(x=>BS.w[x]||0),cv=NAMES.map(x=>BS.c[x]||0),l5=NAMES.map(x=>LK
 const up=(x,y,inv)=>`<span class="${(inv?x<y:x>y)?"up":"dn"}">${x>y?"▲ acima":"▼ abaixo"} da média</span>`;
 const mine=PL[n];
 let mom="";{let cw=0,cc=0,i=mine.length-1;while(i>=0&&mine[i][1]=="1"){cw++;i--}i=mine.length-1;while(i>=0&&mine[i][1]=="w"){cc++;i--}const li=[...mine].reverse().findIndex(x=>x[1]=="1");
-mom=cw>=2?`Está em sequência de <b>${cw}</b> vitórias seguidas.`:cc>=2?`Está em sequência de <b>${cc}</b> cocôzinhos seguidos.`:li==0?`Venceu a última rodada em que jogou (<b>${mine[mine.length-1][0].d}</b>).`:li>0?`Última vitória em <b>${mine[mine.length-1-li][0].d}</b>: já são <b>${li}</b> rodada${li>1?"s":""} sem vencer.`:""}
+mom=cw>=2?`Está em sequência de <b>${cw}</b> vitórias seguidas.`:cc>=2?`Está em sequência de <b>${cc}</b> cocôzinhos seguidos.`:li==0?`Venceu a última rodada em que jogou (<b>${mine[mine.length-1][0].d}</b>).`:li>0?`Última vitória em <b>${mine[mine.length-1-li][0].d}</b>: ${li>1?"já são":"já é"} <b>${li}</b> rodada${li>1?"s":""} sem vencer.`:""}
 let fr="",ca="";{const h2={};R.forEach(r=>{const m=POS[r.i];if(m[n]==null)return;for(const o in m){if(o==n)continue;const x=h2[o]=h2[o]||[0,0];if(m[n]<m[o])x[0]++;else x[1]++}});const L=Object.entries(h2).map(([o,x])=>({o,w:x[0],l:x[1],t:x[0]+x[1]})).filter(x=>x.t>=8);
 const f=L.slice().sort((a,b)=>b.w/b.t-a.w/a.t||b.t-a.t)[0],k=L.slice().sort((a,b)=>b.l/b.t-a.l/a.t||b.t-a.t)[0],p=[];
 if(f&&f.w/f.t>=.6)p.push(`Freguês: <b>${nl(f.o)}</b> (à frente em <b>${f.w}</b> de ${f.t} rodadas juntos)`);if(k&&k.l/k.t>=.4)p.push(`Carrasco: <b>${nl(k.o)}</b> (atrás em <b>${k.l}</b> de ${k.t})`);fr=p.find(x=>x.startsWith("Freguês"))||"";ca=p.find(x=>x.startsWith("Carrasco"))||""}
