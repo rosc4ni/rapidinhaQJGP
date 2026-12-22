@@ -77,6 +77,7 @@ table.pt tr.tie td:first-child{box-shadow:inset 3px 0 0 var(--ac)}.tbar{display:
 .chp{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.chp span{padding:3px 0;text-align:center;font-size:clamp(10px,3.4vw,14px);border-radius:9px}.tir{background:var(--bg);border-left:3px solid var(--ac);border-radius:0 10px 10px 0}
 .r1 td,.r2 td,.r3 td,.rt td{background:transparent}.r1 td:first-child{box-shadow:inset 3px 0 0 #d99a00}.r2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8}.r3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c}.rt td:first-child{box-shadow:inset 3px 0 0 #ef4444}.lkr .sw{width:4px;height:14px;border-radius:2px}
 .tis{font-size:12px;color:var(--mu);margin-bottom:8px}.tg{margin-top:8px;padding:8px 10px;border:1px solid var(--bd);border-left:3px solid var(--ac);border-radius:0 12px 12px 0;background:var(--bg)}.tgd{font-size:12.5px;margin-bottom:4px}.tg .tir{background:none;border:0;border-radius:0;padding:5px 0;margin:0;border-top:1px dashed var(--bd)}.tg .tgd+.tir{border-top:0}.tv{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:9px;background:var(--card);border:1px solid var(--bd);font-size:12px;white-space:nowrap;color:var(--tx)}.tv.dec{border-color:var(--ac);font-weight:700}
+table.pt tr.qr1 td:first-child{box-shadow:inset 3px 0 0 #d99a00}table.pt tr.tie.qr1 td:first-child{box-shadow:inset 3px 0 0 #d99a00,inset 6px 0 0 var(--ac)}table.pt tr.qr2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8}table.pt tr.tie.qr2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8,inset 6px 0 0 var(--ac)}table.pt tr.qr3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c}table.pt tr.tie.qr3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c,inset 6px 0 0 var(--ac)}table.pt tr.qrt td:first-child{box-shadow:inset 3px 0 0 #ef4444}table.pt tr.tie.qrt td:first-child{box-shadow:inset 3px 0 0 #ef4444,inset 6px 0 0 var(--ac)}.lkt{width:100%;font-weight:700;color:var(--tx)}
 </style></head><body>
 <header><h1>Rapidinha <span>QJGP</span></h1><div class="hs" id="hs"></div></header>
 <nav id="nav"></nav>
@@ -87,6 +88,7 @@ table.pt tr.tie td:first-child{box-shadow:inset 3px 0 0 var(--ac)}.tbar{display:
 <li>Toque no título de uma coluna para <b>ordenar</b>. Toque de novo para inverter e em # ou Jogador para voltar à ordem oficial. A colocação oficial fica sempre fixa à esquerda.</li>
 <li>Em <b>qualquer lugar do site</b>, toque no nome de um jogador para abrir o perfil dele.</li>
 <li>O <b>campeonato atual</b> fica acima da geral, com uma barrinha colorida na lateral de cada linha: ouro, prata e bronze para o pódio e vermelho para o último. 👑 KOTM é o campeão e 🚽 TOTM é o último.</li>
+<li>Na classificação geral, as barrinhas mostram o pódio e o TOTM do <b>último campeonato fechado</b>.</li>
 <li>Se jogadores ficarem iguais na tabela e a ordem for decidida por algo que ela não mostra (cadeados, artilharia, sequências ou títulos), o desempate aparece em "Critérios de desempate", e as linhas ficam com uma barra roxa na lateral na classificação geral.</li>
 <li>A legenda e os critérios de desempate ficam no fim da página.</li></ul>
 <div class="hg">🏆 Aba Campeonatos</div><ul>
@@ -255,10 +257,12 @@ const ptab=p=>`<div class="sc">${mkT(p.L.map(o=>({n:o.n,c:o.c,p:o.p,cls:pcls(o,p
 const vis=c=>[c.m1,c.m2,c.m3,c.w,c.a,c.x,c.g].join(),HID=[["🔒","L"],["⚽","G"],["🎖️","RW"],["🧻","RC"],["👑","KC"],["🚽","TC"]];
 const TG=(()=>{const out=[];let i=0;while(i<GL.length){let j=i;while(j+1<GL.length&&vis(GL[j+1].c)==vis(GL[i].c))j++;const g=GL.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}return out})();
 const TIEN=new Set(TG.flat().map(o=>o.n));
-$("tl").innerHTML=TIEN.size?'<div class="lkr"><span><i class="sw" style="background:var(--ac)"></i>⚖️ Empate decidido por critérios fora da tabela</span></div>':"";
+const PREV=[...PR].reverse().find(p=>!p.open&&p.rs.length),PQ={};if(PREV)PREV.L.forEach(o=>{const q=pcls(o,PREV);if(q)PQ[o.n]="q"+q});
+const sw=(c,t)=>`<span><i class="sw" style="background:${c}"></i>${t}</span>`;
+$("tl").innerHTML=`<div class="lkr">${PREV?`<b class="lkt">Último campeonato fechado: ${PREV.l}</b>`+sw("#d99a00","👑 KOTM")+sw("#94a3b8","🥈 Vice")+sw("#b46e3c","🥉 Pódio")+sw("#ef4444","🚽 TOTM"):""}${TIEN.size?sw("var(--ac)","⚖️ Empate decidido por critérios fora da tabela"):""}</div>`;
 let SC=null,SD=1;
 function srt(k){if(!k||k==SC&&SD<0){SC=null;SD=1}else if(k==SC)SD=-1;else{SC=k;SD=1}tb()}
-function tb(){const L=GL.slice();if(SC)L.sort((a,b)=>(b.c[SC]-a.c[SC])*SD);$("tb").innerHTML=mkT(L.map(o=>({n:o.n,c:o.c,p:o.p,cls:TIEN.has(o.n)?"tie":""})),{hd:1,sc:SC,sd:SD})}
+function tb(){const L=GL.slice();if(SC)L.sort((a,b)=>(b.c[SC]-a.c[SC])*SD);$("tb").innerHTML=mkT(L.map(o=>({n:o.n,c:o.c,p:o.p,cls:[TIEN.has(o.n)?"tie":"",PQ[o.n]||""].join(" ").trim()})),{hd:1,sc:SC,sd:SD})}
 // tamanho da letra das tabelas: ajustado ao maior nome de todo o site
 function fitT(){try{const sp=document.createElement("span");sp.style.cssText="position:absolute;visibility:hidden;white-space:nowrap;left:-9999px;font:600 100px system-ui,-apple-system,Segoe UI,Roboto,sans-serif";document.body.appendChild(sp);let m=0;NAMES.forEach(n=>{sp.textContent=E[n]+" "+n;m=Math.max(m,sp.getBoundingClientRect().width)});document.body.removeChild(sp);const W=Math.min(document.documentElement.clientWidth,760)-50,em=2.3+14+m/100+1;document.documentElement.style.setProperty("--tfs",Math.max(10,Math.min(16,Math.floor(W/em*10)/10))+"px")}catch(e){}}
 fitT();try{window.addEventListener("resize",fitT)}catch(e){}
