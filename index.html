@@ -78,6 +78,9 @@ table.pt tr.tie td:first-child{box-shadow:inset 3px 0 0 var(--ac)}.tbar{display:
 .r1 td,.r2 td,.r3 td,.rt td{background:transparent}.r1 td:first-child{box-shadow:inset 3px 0 0 #d99a00}.r2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8}.r3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c}.rt td:first-child{box-shadow:inset 3px 0 0 #ef4444}.lkr .sw{width:4px;height:14px;border-radius:2px}
 .tis{font-size:12px;color:var(--mu);margin-bottom:8px}.tg{margin-top:8px;padding:8px 10px;border:1px solid var(--bd);border-left:3px solid var(--ac);border-radius:0 12px 12px 0;background:var(--bg)}.tgd{font-size:12.5px;margin-bottom:4px}.tg .tir{background:none;border:0;border-radius:0;padding:5px 0;margin:0;border-top:1px dashed var(--bd)}.tg .tgd+.tir{border-top:0}.tv{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:9px;background:var(--card);border:1px solid var(--bd);font-size:12px;white-space:nowrap;color:var(--tx)}.tv.dec{border-color:var(--ac);font-weight:700}
 table.pt tr.qr1 td:first-child{box-shadow:inset 3px 0 0 #d99a00}table.pt tr.tie.qr1 td:first-child{box-shadow:inset 3px 0 0 #d99a00,inset 6px 0 0 var(--ac)}table.pt tr.qr2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8}table.pt tr.tie.qr2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8,inset 6px 0 0 var(--ac)}table.pt tr.qr3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c}table.pt tr.tie.qr3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c,inset 6px 0 0 var(--ac)}table.pt tr.qrt td:first-child{box-shadow:inset 3px 0 0 #ef4444}table.pt tr.tie.qrt td:first-child{box-shadow:inset 3px 0 0 #ef4444,inset 6px 0 0 var(--ac)}.lkt{width:100%;font-weight:700;color:var(--tx)}
+table.pt tr.tie.r1 td:first-child{box-shadow:inset 3px 0 0 #d99a00,inset 6px 0 0 var(--ac)}table.pt tr.tie.r2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8,inset 6px 0 0 var(--ac)}table.pt tr.tie.r3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c,inset 6px 0 0 var(--ac)}table.pt tr.tie.rt td:first-child{box-shadow:inset 3px 0 0 #ef4444,inset 6px 0 0 var(--ac)}
+@media(max-width:350px){nav button{font-size:8.5px;letter-spacing:-.3px}}
+nav button{font-size:clamp(8.5px,2.6vw,11px);letter-spacing:-.3px;padding:6px 0}
 </style></head><body>
 <header><h1>Rapidinha <span>QJGP</span></h1><div class="hs" id="hs"></div></header>
 <nav id="nav"></nav>
@@ -116,16 +119,16 @@ table.pt tr.qr1 td:first-child{box-shadow:inset 3px 0 0 #d99a00}table.pt tr.tie.
 <h2>🏷️ Legenda</h2>
 <div class="card lg"><div class="lgt">Tabela</div><div class="lgg"><div><span>📊</span>Jogos disputados</div><div><span>🥇</span>Campeão</div><div><span>🥈</span>Vice</div><div><span>🥉</span>Terceiro</div><div><span>💩</span>Pior da rodada</div><div><span>✳️</span>Derrota especial</div><div><span>🔻</span>Confirmou e faltou</div><div><span>👑</span>KOTM · campeão do campeonato</div><div><span>🚽</span>TOTM · último do campeonato</div></div><div class="lgt">Rodadas</div><div class="lgg"><div><span>🔒</span>Sem sofrer gol</div><div><span>⚽</span>Recorde de gols</div><div><span>🎖️</span>Recorde de vitórias seguidas</div><div><span>🧻</span>Recorde de cocôzinhos seguidos</div><div><span>💨</span>Sem posição (empate)</div></div></div>
 <h2>⚖️ Critérios de desempate</h2>
-<div class="card"><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>–💩</span><span>–✳️</span><span>–🔻</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor.</p><div id="tn"></div></div>
+<div class="card"><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>–💩</span><span>–✳️</span><span>–🔻</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor. Nos campeonatos valem os mesmos critérios, e só divide a posição quem empata em todos.</p><div id="tn"></div></div>
 </section>
-<section id="s2"><p class="note">Cada campeonato vale um período fixo (JAN, FEV, MAR-JUN, JUL, AGO-NOV e DEZ). 👑 KOTM é o campeão e 🚽 TOTM é o último.</p><div id="per"></div></section>
+<section id="s2"><p class="note">Cada campeonato vale um período fixo (JAN, FEV, MAR-JUN, JUL, AGO-NOV e DEZ). 👑 KOTM é o campeão e 🚽 TOTM é o último. Empates nas colunas são decididos pelos critérios de desempate (barrinha roxa).</p><div id="per"></div></section>
 <section id="s3"><h2>💎 Recordes</h2><div id="rec"></div><p class="note">Os recordes são calculados sozinhos a partir das rodadas (exceto gols num jogo, que são anotados). A data é o dia em que o recorde foi alcançado.</p><h2>🏆 Títulos dos campeonatos</h2><div class="two"><div class="card"><h3>👑 King of the Month · KOTM</h3><div id="kk"></div></div><div class="card"><h3>🚽 Toilet of the Month · TOTM</h3><div id="tt2"></div></div></div></section>
 <section id="s1"><div class="flt"><select id="fp"></select><select id="fl"></select><select id="fv"></select></div><p class="note" id="cnt"></p><div id="rds"></div></section>
 <section id="s4"><select id="ps" style="margin-bottom:10px"></select><div id="pf"></div></section>
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const E={"Roscani": "🎈", "Pedrinho": "😤", "Ramon": "™️", "Fernando": "🐭", "Bernardo": "⚫️", "Humberto": "🌳", "Tirolo": "👂", "Castro": "👨‍🍼", "Ponês": "🚬", "Rufles": "👄", "Jorjão": "🦧", "Digo": "🐿️", "Biel": "🔩", "Luigi": "👃", "Suriano": "💪", "Gui": "👣", "Monare": "🏓", "Lucas": "🤭", "João Matheus": "📈", "Renato": "🙆‍♂️", "Thanos": "🏋️", "Lambari": "🐠"};
+const E={"Roscani": "🎈", "Pedrinho": "😤", "Ramon": "™️", "Fernando": "🐭", "Bernardo": "⚫️", "Humberto": "🌳", "Tirolo": "👂", "Castro": "👨‍🍼", "Ponês": "🚬", "Rufles": "👄", "Jorjão": "🦧", "Digo": "🐿️", "Biel": "🔩", "Luigi": "👃", "Suriano": "💪", "Gui": "👣", "Monare": "🏓", "Lucas": "🤭", "João Matheus": "📈", "Renato": "🙆‍♂️", "Thanos": "🏋️", "Lambari": "🐠", "Androvani": "🟧", "Miguel": "🏋️", "Godoy": "🩼"};
 const NAMES=Object.keys(E);
 const nl=n=>`<a class="pl" onclick="pf('${n}')">${E[n]||""} ${n}</a>`;
 const nls=n=>`<a class="pl" onclick="event.preventDefault();event.stopPropagation();pf('${n}')">${n}</a>`;
@@ -207,7 +210,8 @@ const R=`06/12/24|5||Roscani,Bernardo,Pedrinho,Ponês|Lambari
 28/07/26|5||Castro,Roscani,Fernando|Pedrinho*
 02/11/26|3||Ramon🔒,Fernando🔒,Biel,Pedrinho,Roscani,Castro,Rufles,Bernardo,Tirolo,Thanos|João Matheus
 16/12/26|3||Ponês🔒,Jorjão🔒,Rufles|Roscani|Bernardo
-22/12/26|5||Fernando,Pedrinho,Roscani,Ramon,Rufles*|Bernardo`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
+22/12/26|5||Fernando,Pedrinho,Roscani,Ramon,Rufles*|Bernardo
+28/12/26|5||Fernando,Tirolo,Pedrinho*,Roscani*,Androvani,Biel,Miguel|Godoy`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
 const ANUL={53:"a bola furou"};
 const GOALS={5:[["Roscani",13,"13/12/25"]],3:[["Roscani",8,"01/05/25"]]};
 const GR=new Set(Object.values(GOALS).flatMap(a=>a.map(x=>x[0]+"|"+x[2])));
@@ -254,7 +258,8 @@ const TCOLS=[["g","📊"],["m1","🥇"],["m2","🥈"],["m3","🥉"],["w","💩"]
 const TCG='<colgroup><col style="width:2.3em"><col><col span="7" style="width:2em"></colgroup>';
 const mkT=(L,o)=>`<table class="pt">${TCG}<tr><th${o.hd?' onclick="srt(0)"':""}>#</th><th class="n"${o.hd?' onclick="srt(0)"':""}>Jogador</th>${TCOLS.map(([k,h])=>`<th class="${o.sc==k?"sel"+(o.sd<0?" asc":""):""}"${o.hd?` onclick="srt('${k}')"`:""}>${h}</th>`).join("")}</tr>${L.map(r=>`<tr class="${r.cls||""}"><td>${r.p}º</td><td class="n">${nl(r.n)}</td>${TCOLS.map(([k])=>`<td${o.sc==k?' class="sc2"':""}>${r.c[k]||"-"}</td>`).join("")}</tr>`).join("")}</table>`;
 const pcls=(o,p)=>p.bot.includes(o.n)?"rt":o.p==1?"r1":o.p==2?"r2":o.p==3?"r3":"";
-const ptab=p=>`<div class="sc">${mkT(p.L.map(o=>({n:o.n,c:o.c,p:o.p,cls:pcls(o,p)})),{})}</div>`;
+const tgr=L=>{const out=[];let i=0;while(i<L.length){let j=i;while(j+1<L.length&&vis(L[j+1].c)==vis(L[i].c))j++;const g=L.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}return out};
+const ptab=p=>{const T=new Set(tgr(p.L).flat().map(o=>o.n));return`<div class="sc">${mkT(p.L.map(o=>({n:o.n,c:o.c,p:o.p,cls:[T.has(o.n)?"tie":"",pcls(o,p)].join(" ").trim()})),{})}</div>${T.size?'<div class="lkr"><span><i class="sw" style="background:var(--ac)"></i>⚖️ Empate decidido por critérios fora da tabela</span></div>':""}`};
 const vis=c=>[c.m1,c.m2,c.m3,c.w,c.a,c.x,c.g].join(),HID=[["🔒","L"],["⚽","G"],["🎖️","RW"],["🧻","RC"],["👑","KC"],["🚽","TC"]];
 const TG=(()=>{const out=[];let i=0;while(i<GL.length){let j=i;while(j+1<GL.length&&vis(GL[j+1].c)==vis(GL[i].c))j++;const g=GL.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}return out})();
 const TIEN=new Set(TG.flat().map(o=>o.n));
@@ -277,6 +282,7 @@ $("per").innerHTML=PR.slice().reverse().map((p,ix)=>{const sub=!p.rs.length?"Nã
 const body=p.rs.length?ptab(p):`<p class="note">Sem rodadas nesse campeonato.</p>`;
 return`<details class="card"${ix==0?" open":""}><summary><div class="ph"><b>🏆 ${p.l}</b><span class="cv"><span class="c1">clique para ver ▸</span><span class="c2">fechar ▾</span></span></div><div class="pw">${sub}</div></summary>${body}</details>`}).join("");
 {const p=[...PR].reverse().find(x=>x.rs.length);if(p)$("cur").innerHTML=`<h2>📍 Campeonato atual · ${p.l} <span class="mu" style="font-size:13px;font-weight:400">${p.open?"(em disputa)":"(encerrado)"}</span></h2><div class="card">${ptab(p)}<div class="lkr"><span><i class="sw" style="background:#d99a00"></i>👑 KOTM</span><span><i class="sw" style="background:#94a3b8"></i>🥈 Vice</span><span><i class="sw" style="background:#b46e3c"></i>🥉 Pódio</span><span><i class="sw" style="background:#ef4444"></i>🚽 TOTM</span></div></div>`}
+{const p=[...PR].reverse().find(x=>x.rs.length),G=p?tgr(p.L):[];if(G.length)$("tn").innerHTML+=`<div class="tien"><div class="tih">📍 No campeonato ${p.l}</div>${G.map(g=>{const cs=[["🔒","L"],["⚽","G"]].filter(([e,k])=>new Set(g.map(o=>o.c[k])).size>1);return`<div class="tgrp">${g.map(o=>`<div class="tir"><span class="tp">${o.p}º</span><span class="tnm">${nl(o.n)}</span><span class="tc">${cs.map(([e,k])=>`${e} ${o.c[k]}`).join(" · ")}</span></div>`).join("")}</div>`}).join("")}</div>`}
 // rodadas
 const ln=(p,r,pre,hp)=>{const n=bn(p),f=(FD[r.i]||{})[n]||[];return`<div class="l ${({"🥇":"g1","🥈":"g2","🥉":"g3","💩":"gw","🔻":"gx"})[pre]||"go"}${n==hp?" hl":""}">${pre} ${nl(n)}${has(p,"*")?" ✳️":""}${has(p,"🔒")?" 🔒":""}${has(p,"⚽")&&GR.has(n+"|"+r.d)?" ⚽":""}${f.map(e=>" "+e).join("")}</div>`};
 const card=(r,hp)=>{let k=nT(r);const P=[],O=[];r.o.forEach(p=>{if(p[0]=="~"){P.push(ln(p,r,"💨",hp));return}k++;(k<4?P:O).push(ln(p,r,["🥇","🥈","🥉"][k-1]||k+"º",hp))});
