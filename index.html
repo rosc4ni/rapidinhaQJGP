@@ -122,13 +122,13 @@ nav button{font-size:clamp(8.5px,2.6vw,11px);letter-spacing:-.3px;padding:6px 0}
 <div class="card"><div class="chp"><span>+🥇</span><span>+🥈</span><span>+🥉</span><span>–💩</span><span>–✳️</span><span>–🔻</span><span>+📊</span><span>+🔒</span><span>+⚽</span><span>+🎖️</span><span>–🧻</span><span>+👑</span><span>–🚽</span></div><p class="note">Aplicados na ordem. + quanto mais, melhor; – quanto menos, melhor. Nos campeonatos valem os mesmos critérios, e só divide a posição quem empata em todos.</p><div id="tn"></div></div>
 </section>
 <section id="s2"><p class="note">Cada campeonato vale um período fixo (JAN, FEV, MAR-JUN, JUL, AGO-NOV e DEZ). 👑 KOTM é o campeão e 🚽 TOTM é o último. Empates nas colunas são decididos pelos critérios de desempate (barrinha roxa).</p><div id="per"></div></section>
-<section id="s3"><h2>💎 Recordes</h2><div id="rec"></div><p class="note">Os recordes são calculados sozinhos a partir das rodadas (exceto gols num jogo, que são anotados). A data é o dia em que o recorde foi alcançado.</p><h2>🏆 Títulos dos campeonatos</h2><div class="two"><div class="card"><h3>👑 King of the Month · KOTM</h3><div id="kk"></div></div><div class="card"><h3>🚽 Toilet of the Month · TOTM</h3><div id="tt2"></div></div></div></section>
+<section id="s3"><h2>🌟 Recordes</h2><div id="rec"></div><p class="note">Os recordes são calculados sozinhos a partir das rodadas (exceto gols num jogo, que são anotados). A data é o dia em que o recorde foi alcançado.</p><h2>🏆 Títulos dos campeonatos</h2><div class="two"><div class="card"><h3>👑 King of the Month · KOTM</h3><div id="kk"></div></div><div class="card"><h3>🚽 Toilet of the Month · TOTM</h3><div id="tt2"></div></div></div></section>
 <section id="s1"><div class="flt"><select id="fp"></select><select id="fl"></select><select id="fv"></select></div><p class="note" id="cnt"></p><div id="rds"></div></section>
 <section id="s4"><select id="ps" style="margin-bottom:10px"></select><div id="pf"></div></section>
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const E={"Roscani": "🎈", "Pedrinho": "😤", "Ramon": "™️", "Fernando": "🐭", "Bernardo": "⚫️", "Humberto": "🌳", "Tirolo": "👂", "Castro": "👨‍🍼", "Ponês": "🚬", "Rufles": "👄", "Jorjão": "🦧", "Digo": "🐿️", "Biel": "🔩", "Luigi": "👃", "Suriano": "💪", "Gui": "👣", "Monare": "🏓", "Lucas": "🤭", "João Matheus": "📈", "Renato": "🙆‍♂️", "Thanos": "🏋️", "Lambari": "🐠", "Androvani": "🟧", "Miguel": "🏋️", "Godoy": "🩼"};
+const E={"Roscani": "🎈", "Pedrinho": "😤", "Ramon": "™️", "Fernando": "🐭", "Bernardo": "⚫️", "Humberto": "🌳", "Tirolo": "👂", "Castro": "👨‍🍼", "Ponês": "🚬", "Rufles": "👄", "Jorjão": "🦧", "Digo": "🐿️", "Biel": "🔩", "Luigi": "👃", "Suriano": "💪", "Gui": "👣", "Monare": "🏓", "Lucas": "🤭", "João Matheus": "📈", "Renato": "🙆‍♂️", "Thanos": "💎", "Lambari": "🐠", "Androvani": "🟧", "Miguel": "🏋️", "Godoy": "🩼"};
 const NAMES=Object.keys(E);
 const nl=n=>`<a class="pl" onclick="pf('${n}')">${E[n]||""} ${n}</a>`;
 const nls=n=>`<a class="pl" onclick="event.preventDefault();event.stopPropagation();pf('${n}')">${n}</a>`;
@@ -211,7 +211,8 @@ const R=`06/12/24|5||Roscani,Bernardo,Pedrinho,Ponês|Lambari
 02/11/26|3||Ramon🔒,Fernando🔒,Biel,Pedrinho,Roscani,Castro,Rufles,Bernardo,Tirolo,Thanos|João Matheus
 16/12/26|3||Ponês🔒,Jorjão🔒,Rufles|Roscani|Bernardo
 22/12/26|5||Fernando,Pedrinho,Roscani,Ramon,Rufles*|Bernardo
-28/12/26|5||Fernando,Tirolo,Pedrinho*,Roscani*,Androvani,Biel,Miguel|Godoy`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
+28/12/26|5||Fernando,Tirolo,Pedrinho*,Roscani*,Androvani,Biel,Miguel|Godoy
+29/12/26|5||Roscani,Pedrinho,Ponês,Biel,Fernando,Tirolo*|Jorjão*`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
 const ANUL={53:"a bola furou"};
 const GOALS={5:[["Roscani",13,"13/12/25"]],3:[["Roscani",8,"01/05/25"]]};
 const GR=new Set(Object.values(GOALS).flatMap(a=>a.map(x=>x[0]+"|"+x[2])));
