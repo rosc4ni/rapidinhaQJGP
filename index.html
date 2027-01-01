@@ -216,8 +216,8 @@ const R=`06/12/24|5||Roscani,Bernardo,Pedrinho,Ponês|Lambari
 const ANUL={53:"a bola furou"};
 const GOALS={5:[["Roscani",13,"13/12/25"]],3:[["Roscani",8,"01/05/25"]]};
 const GR=new Set(Object.values(GOALS).flatMap(a=>a.map(x=>x[0]+"|"+x[2])));
-const PER=["DEZ/24","JAN/25","FEV/25","MAR-JUN/25","JUL/25","AGO-NOV/25","DEZ/25","JAN/26","FEV/26","MAR-JUN/26","JUL/26","AGO-NOV/26","DEZ/26"];
-const OPEN=["DEZ/26"];
+const PER=["DEZ/24","JAN/25","FEV/25","MAR-JUN/25","JUL/25","AGO-NOV/25","DEZ/25","JAN/26","FEV/26","MAR-JUN/26","JUL/26","AGO-NOV/26","DEZ/26","JAN/27"];
+const OPEN=["JAN/27"];
 const bn=p=>p.replace(/^~/,"").replace(/[*🔒⚽🎖🧻].*$/u,"").trim();
 const has=(p,c)=>p.includes(c);
 const ym=d=>{const p=d.split("/");return+p[2]*12+ +p[1]};
@@ -279,7 +279,7 @@ $("tn").innerHTML=TG.length?`<div class="tien"><div class="tih">⚖️ Desempate
 // títulos
 const rk=(M,cls)=>{const L=Object.entries(M).sort((a,b)=>b[1].length-a[1].length),mx=L.length?L[0][1].length:1;return L.map(([n,l])=>`<div class="tr2"><div class="t2h"><b class="bn2 ${cls}">${l.length}</b><span class="nm2">${nl(n)}</span></div><small class="mo">${l.join(" · ")}</small></div>`).join("")};
 $("kk").innerHTML=rk(KM,"k");$("tt2").innerHTML=rk(TM,"t");
-$("per").innerHTML=PR.slice().reverse().map((p,ix)=>{const sub=!p.rs.length?"Não houve disputa":p.open?`Em disputa · parcial: 👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`:`👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`;
+$("per").innerHTML=PR.slice().reverse().map((p,ix)=>{const sub=!p.rs.length?(p.open?"Em disputa · sem rodadas ainda":"Não houve disputa"):p.open?`Em disputa · parcial: 👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`:`👑 ${p.top.map(nls).join(", ")} · 🚽 ${p.bot.map(nls).join(", ")}`;
 const body=p.rs.length?ptab(p):`<p class="note">Sem rodadas nesse campeonato.</p>`;
 return`<details class="card"${ix==0?" open":""}><summary><div class="ph"><b>🏆 ${p.l}</b><span class="cv"><span class="c1">clique para ver ▸</span><span class="c2">fechar ▾</span></span></div><div class="pw">${sub}</div></summary>${body}</details>`}).join("");
 {const p=[...PR].reverse().find(x=>x.rs.length);if(p)$("cur").innerHTML=`<h2>📍 Campeonato atual · ${p.l} <span class="mu" style="font-size:13px;font-weight:400">${p.open?"(em disputa)":"(encerrado)"}</span></h2><div class="card">${ptab(p)}<div class="lkr"><span><i class="sw" style="background:#d99a00"></i>👑 KOTM</span><span><i class="sw" style="background:#94a3b8"></i>🥈 Vice</span><span><i class="sw" style="background:#b46e3c"></i>🥉 Pódio</span><span><i class="sw" style="background:#ef4444"></i>🚽 TOTM</span></div></div>`}
