@@ -81,6 +81,22 @@ table.pt tr.qr1 td:first-child{box-shadow:inset 3px 0 0 #d99a00}table.pt tr.tie.
 table.pt tr.tie.r1 td:first-child{box-shadow:inset 3px 0 0 #d99a00,inset 6px 0 0 var(--ac)}table.pt tr.tie.r2 td:first-child{box-shadow:inset 3px 0 0 #94a3b8,inset 6px 0 0 var(--ac)}table.pt tr.tie.r3 td:first-child{box-shadow:inset 3px 0 0 #b46e3c,inset 6px 0 0 var(--ac)}table.pt tr.tie.rt td:first-child{box-shadow:inset 3px 0 0 #ef4444,inset 6px 0 0 var(--ac)}
 @media(max-width:350px){nav button{font-size:8.5px;letter-spacing:-.3px}}
 nav button{font-size:clamp(8.5px,2.6vw,11px);letter-spacing:-.3px;padding:6px 0}
+.mv{display:inline;font-size:10px;margin-left:4px;white-space:nowrap}.vsb{width:100%;margin-top:10px;padding:9px;border-radius:10px;border:1px solid var(--ac);background:transparent;color:var(--ac);font-weight:600;font-size:14px}#vsw select{margin-top:8px}.vsl{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;text-align:center;padding:6px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.vsl b{justify-self:center}.vsbar{height:12px;border-radius:8px;background:#f59e0b;overflow:hidden;margin-top:10px}.vsbar i{display:block;height:100%;background:var(--ac)}.vsp{display:flex;justify-content:space-between;font-size:13px;padding-top:3px}.vsp b:first-child{color:var(--ac)}.vsp b:last-child{color:#d97706}.vsv{text-align:center;font-weight:700;margin:10px 0}.vsf{display:flex;justify-content:center;gap:8px}.vsf span{display:grid;justify-items:center;border:2px solid var(--ac);border-radius:12px;padding:4px 6px;font-size:20px}.vsf .vb{border-color:#f59e0b}.vsf small{font-size:10px}
+/* confronto direto */
+#vsr>.vsl:first-child{grid-template-columns:1fr auto 1fr;border:0;padding:12px 0 0;align-items:stretch}#vsr>.vsl:first-child b{justify-self:stretch;display:grid;place-items:center;padding:10px 4px;border-radius:14px;border:2px solid var(--ac);font-size:15px}#vsr>.vsl:first-child b:last-child{border-color:#f59e0b}#vsr>.vsl:first-child span{align-self:center;font-weight:800;color:var(--mu)}
+.vsbar{height:16px}.vsp{align-items:center;color:var(--mu);font-size:12px}.vsp b{font-size:20px}.vsv{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:10px;font-size:16px}#vsr .note{text-align:center}.vsf{gap:6px}.vsf span{flex:1;max-width:58px;padding:6px 0;background:rgba(79,70,229,.1)}.vsf .vb{background:rgba(245,158,11,.12)}
+#vsr h3{text-align:center;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mu);margin:12px 0 2px;padding-top:10px;border-top:1px solid var(--bd)}.vsl{grid-template-columns:58px 1fr 58px;align-items:center;padding:3px 0}.vsl>b{font-size:16px;min-width:44px;padding:2px 6px;border-radius:9px}.vsl>span{font-size:13px}
+.rrtop{justify-content:flex-start}.rrt{flex:1}
+.rrs{grid-template-columns:repeat(2,minmax(0,1fr))}.rr{min-width:0}.rrh{white-space:normal}.rrn{min-width:0}
+.rrs .rr:nth-child(7) .rrn{font-size:11.5px;white-space:nowrap}.rrs .rr:nth-child(7) .rrv{font-size:28px}
+/* cards de recorde centralizados */
+.rrs .rr{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0;padding:12px 6px 10px;border:1px solid var(--bd);border-top:4px solid var(--gold);border-radius:16px}.rrs .rrtop{flex-direction:column;justify-content:flex-start;gap:4px;width:100%}.rrs .rri{font-size:26px;width:46px;height:46px;border-radius:50%;background:rgba(217,154,0,.15);display:grid;place-items:center}.rrs .rrt{flex:none;font-size:13px;line-height:1.25;min-height:34px;margin:0}.rrt small{display:block;font-size:11px;font-weight:500;color:var(--mu)}
+.rrs .rrh{display:contents}.rrs .rrn{order:2;font-size:14px;font-weight:700;margin-top:7px;white-space:normal}.rrs .rrn small{display:block;margin:1px 0 0;font-size:11px;font-weight:400;color:var(--mu)}.rrs .rrv{order:1;position:static;font-size:40px;line-height:1.1;margin-top:4px}.rrs .rr:nth-child(7) .rrn{font-size:13px;white-space:normal}.rrs .rr:nth-child(7) .rrv{font-size:40px}
+/* compacto */
+.rrs{gap:6px}.rrs .rr{padding:7px 4px;border-top-width:3px;border-radius:12px}.rrs .rrtop{gap:1px}.rrs .rri{width:auto;height:auto;background:none;font-size:18px}.rrs .rrt{min-height:0;font-size:12px}.rrt small{display:inline;font-size:10.5px}.rrt small::before{content:" · "}.rrs .rrv,.rrs .rr:nth-child(7) .rrv{font-size:26px;margin-top:1px}.rrs .rrn,.rrs .rr:nth-child(7) .rrn{font-size:12.5px;margin-top:2px;line-height:1.3}.rrs .rrn small{display:inline;margin-left:4px;font-size:10px}.rrs .rr:nth-child(7) .rrn small{display:block;margin:0}
+.rrs .rr:nth-child(7) .rrv{display:none}.duel{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2px;margin-top:3px;width:100%}.duel em{font-style:normal;color:var(--mu);font-weight:700}.duo{display:flex;flex-direction:column;align-items:center;font-size:11.5px;line-height:1.3}.duo i{font-style:normal;font-size:17px}.duo b{font-size:26px;line-height:1.1;color:var(--gold)}.duot{display:block;font-size:10px;font-weight:400;color:var(--mu)}.rrs .rr:nth-child(7) .rrn{width:100%}
+.pt td.n{white-space:nowrap}.pt td.n .pl,.pt td.n .mv{display:inline}.pt .mv.up,.pt .mv.dn{background:none;border:0;padding:0;width:auto}.pt .mv.up{color:#16a34a}.pt .mv.dn{color:#dc2626}
 </style></head><body>
 <header><h1>Rapidinha <span>QJGP</span></h1><div class="hs" id="hs"></div></header>
 <nav id="nav"></nav>
@@ -213,7 +229,7 @@ const R=`06/12/24|5||Roscani,Bernardo,Pedrinho,Ponês|Lambari
 22/12/26|5||Fernando,Pedrinho,Roscani,Ramon,Rufles*|Bernardo
 28/12/26|5||Fernando,Tirolo,Pedrinho*,Roscani*,Androvani,Biel,Miguel|Godoy
 29/12/26|5||Roscani,Pedrinho,Ponês,Biel,Fernando,Tirolo*|Jorjão*`.split("\n").map((l,i)=>{const[d,v,loc,o,w,x]=l.split("|");return{i:i+1,d,v:+v,loc:loc||"CT",o:o.split(","),w,x:x?x.split(",").map(s=>s.trim()):[]}});
-const ANUL={53:"a bola furou"};
+const ANUL={53:"A bola furou: quem está com 💨 não conta nas estatísticas"};
 const GOALS={5:[["Roscani",13,"13/12/25"]],3:[["Roscani",8,"01/05/25"]]};
 const GR=new Set(Object.values(GOALS).flatMap(a=>a.map(x=>x[0]+"|"+x[2])));
 const PER=["DEZ/24","JAN/25","FEV/25","MAR-JUN/25","JUL/25","AGO-NOV/25","DEZ/25","JAN/26","FEV/26","MAR-JUN/26","JUL/26","AGO-NOV/26","DEZ/26","JAN/27"];
@@ -225,13 +241,13 @@ const rg=l=>{const[a,y]=l.split("/"),p=a.split("-");return[+y*12+MS[p[0]],+y*12+
 const nT=r=>r.o.filter(p=>p[0]=="~").length;
 const cmp=(a,b)=>{for(let i=0;i<a.length;i++)if(a[i]!=b[i])return b[i]-a[i];return 0};
 function stats(rs){const s={};const g=n=>s[n]=s[n]||{g:0,m1:0,m2:0,m3:0,d:0,w:0,a:0,x:0,L:0,G:0};
-rs.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const c=g(bn(p));c.g++;if(has(p,"*"))c.a++;if(has(p,"🔒"))c.L++;if(has(p,"⚽"))c.G++;if(p[0]=="~")c.d++;else{k++;if(k<4)c["m"+k]++}});
+rs.forEach(r=>{let k=nT(r);r.o.forEach(p=>{if(p[0]=="~")return;const c=g(bn(p));c.g++;if(has(p,"*"))c.a++;if(has(p,"🔒"))c.L++;if(has(p,"⚽"))c.G++;if(p[0]=="~")c.d++;else{k++;if(k<4)c["m"+k]++}});
 const c=g(bn(r.w));c.g++;c.w++;if(has(r.w,"*"))c.a++;r.x.forEach(n=>{const c=g(n);c.g++;c.x++})});return s}
 const pk=c=>[c.m1,c.m2,c.m3,-c.w,-c.a,-c.x,c.g,c.L,c.G];
 function rank(s,kf){const L=Object.entries(s).map(([n,c])=>({n,c,k:kf(c)})).sort((a,b)=>cmp(a.k,b.k));L.forEach((o,i)=>o.p=i&&!cmp(o.k,L[i-1].k)?L[i-1].p:i+1);return L}
 // sequências (só contam as rodadas em que o jogador esteve; faltar não zera) e marcações automáticas de recorde
 const FL={},BS={w:{},c:{}},BD={w:{},c:{}},BI={w:{},c:{}};
-(()=>{const cur={w:{},c:{}},mx={w:0,c:0};R.forEach(r=>{const win=nT(r)?null:bn(r.o[0]),lose=bn(r.w);[...r.o.map(bn),lose].forEach(n=>{[["w",win],["c",lose]].forEach(([k,who])=>{if(n!=who){cur[k][n]=0;return}const c=cur[k][n]=(cur[k][n]||0)+1;if(c>(BS[k][n]||0)){BS[k][n]=c;BD[k][n]=r.d;BI[k][n]=r.i}if(c>=3&&c>=mx[k]){const f=FL[r.i]=FL[r.i]||{};(f[n]=f[n]||[]).push(k=="w"?"🎖️":"🧻")}if(c>mx[k])mx[k]=c})})})})();
+(()=>{const cur={w:{},c:{}},mx={w:0,c:0};R.forEach(r=>{const win=nT(r)?null:bn(r.o[0]),lose=bn(r.w);[...r.o.filter(p=>p[0]!="~").map(bn),lose].forEach(n=>{[["w",win],["c",lose]].forEach(([k,who])=>{if(n!=who){cur[k][n]=0;return}const c=cur[k][n]=(cur[k][n]||0)+1;if(c>(BS[k][n]||0)){BS[k][n]=c;BD[k][n]=r.d;BI[k][n]=r.i}if(c>=3&&c>=mx[k]){const f=FL[r.i]=FL[r.i]||{};(f[n]=f[n]||[]).push(k=="w"?"🎖️":"🧻")}if(c>mx[k])mx[k]=c})})})})();
 const FD={};["w","c"].forEach(k=>{const m=Math.max(0,...Object.values(BS[k]));Object.keys(BS[k]).filter(n=>BS[k][n]==m).forEach(n=>{const i=BI[k][n];FD[i]=FD[i]||{};(FD[i][n]=FD[i][n]||[]).push(k=="w"?"🎖️":"🧻")})});
 const LK={5:{},3:{}},LD={5:{},3:{}};
 R.forEach(r=>[...r.o,r.w].forEach(p=>{if(has(p,"🔒")){const n=bn(p);LK[r.v][n]=(LK[r.v][n]||0)+1;LD[r.v][n]=r.d}}));
@@ -250,23 +266,28 @@ const REC=[];
 [5,3].forEach(v=>{const[m,L]=tpm(LK[v]);REC.push({ic:"🔒",t:`Sem sofrer gol (${v} vidas)`,v:m,L:L.map(n=>[n,LD[v][n]])})});
 const BG={};const bg=n=>BG[n]=BG[n]||{w:0,c:0,g:[],l:[]};
 REC[0].L.forEach(([n])=>bg(n).w=1);REC[1].L.forEach(([n])=>bg(n).c=1);REC[2].L.forEach(([n])=>bg(n).g.push("₅"));REC[3].L.forEach(([n])=>bg(n).g.push("₃"));REC[4].L.forEach(([n])=>bg(n).l.push("₅"));REC[5].L.forEach(([n])=>bg(n).l.push("₃"));
+{const P={};R.forEach(r=>{if(nT(r))return;const k=[bn(r.o[0]),bn(r.o[1]||r.w)],key=k.slice().sort().join("|"),p=P[key]=P[key]||{t:0,w:{},d:""};p.t++;p.w[k[0]]=(p.w[k[0]]||0)+1;p.d=r.d});const m=Math.max(...Object.values(P).map(p=>p.t));
+REC.push({ic:"⚔️",t:`Maior rivalidade (${m} finais)`,v:m,L:Object.entries(P).filter(([k,p])=>p.t==m).map(([k,p])=>[k,`última em ${p.d}`]),nm:k=>{const[a,b]=k.split("|"),w=P[k].w;const[p,q]=(w[b]||0)>(w[a]||0)?[b,a]:[a,b],side=n=>`<a class="pl duo" onclick="pf('${n}')"><i>${E[n]}</i>${n}<b>${w[n]||0}</b></a>`;return`<span class="duel">${side(p)}<em>x</em>${side(q)}</span><span class="duot">vitórias nas finais</span>`}});
+const q=r=>r.o.length+1,M=Math.max(...R.map(q));REC.push({ic:"👥",t:"Mais jogadores numa rodada",v:M,L:R.filter(r=>q(r)==M).map(r=>[r.i,r.d]),nm:i=>`${i}ª rodada`})}
 const badge=n=>{const b=BG[n];return b?[b.w?"🎖️":"",b.c?"🧻":"",b.g.length?"⚽"+b.g.join(""):"",b.l.length?"🔒"+b.l.join(""):""].filter(Boolean).join(" "):""};
-$("rec").innerHTML=`<div class="rrs">${REC.map(r=>`<div class="rr"><div class="rrtop"><span class="rri">${r.ic}</span><span class="rrt">${r.t}</span></div>${r.L.map(([n,d],i)=>`<div class="rrh"><div class="rrn">${nl(n)}<small>📅 ${d}</small></div>${i==0?`<span class="rrv">${r.v}</span>`:""}</div>`).join("")}</div>`).join("")}</div>`;
+$("rec").innerHTML=`<div class="rrs">${REC.map(r=>`<div class="rr"><div class="rrtop"><span class="rri">${r.ic}</span><span class="rrt">${r.t.replace(/ \((.*)\)/,"<small>$1</small>")}</span></div>${r.L.map(([n,d],i)=>`<div class="rrh"><div class="rrn">${(r.nm||nl)(n)}<small>📅 ${d}</small></div>${i==0?`<span class="rrv">${r.v}</span>`:""}</div>`).join("")}</div>`).join("")}</div>`;
 // cabeçalho
 $("hs").innerHTML=`<span>📅 ${R.length} rodadas</span><span>👥 ${NAMES.length} jogadores</span><span>🕒 última: ${R[R.length-1].d}</span>`;
 // classificação ordenável
 const TCOLS=[["g","📊"],["m1","🥇"],["m2","🥈"],["m3","🥉"],["w","💩"],["a","✳️"],["x","🔻"]];
 const TCG='<colgroup><col style="width:2.3em"><col><col span="7" style="width:2em"></colgroup>';
-const mkT=(L,o)=>`<table class="pt">${TCG}<tr><th${o.hd?' onclick="srt(0)"':""}>#</th><th class="n"${o.hd?' onclick="srt(0)"':""}>Jogador</th>${TCOLS.map(([k,h])=>`<th class="${o.sc==k?"sel"+(o.sd<0?" asc":""):""}"${o.hd?` onclick="srt('${k}')"`:""}>${h}</th>`).join("")}</tr>${L.map(r=>`<tr class="${r.cls||""}"><td>${r.p}º</td><td class="n">${nl(r.n)}</td>${TCOLS.map(([k])=>`<td${o.sc==k?' class="sc2"':""}>${r.c[k]||"-"}</td>`).join("")}</tr>`).join("")}</table>`;
+const mkT=(L,o)=>`<table class="pt">${TCG}<tr><th${o.hd?' onclick="srt(0)"':""}>#</th><th class="n"${o.hd?' onclick="srt(0)"':""}>Jogador</th>${TCOLS.map(([k,h])=>`<th class="${o.sc==k?"sel"+(o.sd<0?" asc":""):""}"${o.hd?` onclick="srt('${k}')"`:""}>${h}</th>`).join("")}</tr>${L.map(r=>`<tr class="${r.cls||""}"><td>${r.p}º</td><td class="n">${nl(r.n)}${o.hd?arw(r):r.dv?`<small class="mv ${r.dv>0?"up":"dn"}">${r.dv>0?"▲":"▼"}${Math.abs(r.dv)}</small>`:""}</td>${TCOLS.map(([k])=>`<td${o.sc==k?' class="sc2"':""}>${r.c[k]||"-"}</td>`).join("")}</tr>`).join("")}</table>`;
 const pcls=(o,p)=>p.bot.includes(o.n)?"rt":o.p==1?"r1":o.p==2?"r2":o.p==3?"r3":"";
 const tgr=L=>{const out=[];let i=0;while(i<L.length){let j=i;while(j+1<L.length&&vis(L[j+1].c)==vis(L[i].c))j++;const g=L.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}return out};
-const ptab=p=>{const T=new Set(tgr(p.L).flat().map(o=>o.n));return`<div class="sc">${mkT(p.L.map(o=>({n:o.n,c:o.c,p:o.p,cls:[T.has(o.n)?"tie":"",pcls(o,p)].join(" ").trim()})),{})}</div>${T.size?'<div class="lkr"><span><i class="sw" style="background:var(--ac)"></i>⚖️ Empate decidido por critérios fora da tabela</span></div>':""}`};
+const ptab=p=>{const T=new Set(tgr(p.L).flat().map(o=>o.n)),PP={};if(p===[...PR].reverse().find(x=>x.rs.length))rank(stats(p.rs.slice(0,-1)),pk).forEach(x=>PP[x.n]=x.p);return`<div class="sc">${mkT(p.L.map(o=>({n:o.n,c:o.c,p:o.p,dv:PP[o.n]?PP[o.n]-o.p:0,cls:[T.has(o.n)?"tie":"",pcls(o,p)].join(" ").trim()})),{})}</div>${T.size?'<div class="lkr"><span><i class="sw" style="background:var(--ac)"></i>⚖️ Empate decidido por critérios fora da tabela</span></div>':""}`};
 const vis=c=>[c.m1,c.m2,c.m3,c.w,c.a,c.x,c.g].join(),HID=[["🔒","L"],["⚽","G"],["🎖️","RW"],["🧻","RC"],["👑","KC"],["🚽","TC"]];
 const TG=(()=>{const out=[];let i=0;while(i<GL.length){let j=i;while(j+1<GL.length&&vis(GL[j+1].c)==vis(GL[i].c))j++;const g=GL.slice(i,j+1);if(g.length>1&&new Set(g.map(o=>o.p)).size>1)out.push(g);i=j+1}return out})();
 const TIEN=new Set(TG.flat().map(o=>o.n));
 const PREV=[...PR].reverse().find(p=>!p.open&&p.rs.length),PQ={};if(PREV)PREV.L.forEach(o=>{const q=pcls(o,PREV);if(q)PQ[o.n]="q"+q});
 const sw=(c,t)=>`<span><i class="sw" style="background:${c}"></i>${t}</span>`;
-$("tl").innerHTML=`<div class="lkr">${TIEN.size?sw("var(--ac)","⚖️ Empate decidido por critérios fora da tabela"):""}${PREV?`<b class="lkt">Último campeonato fechado: ${PREV.l}</b>`+sw("#d99a00","👑 KOTM")+sw("#94a3b8","🥈 Vice")+sw("#b46e3c","🥉 Pódio")+sw("#ef4444","🚽 TOTM"):""}</div>`;
+$("tl").innerHTML=`<div class="lkr"><span>▲▼ Posições ganhas ou perdidas na ${R.length}ª rodada</span>${TIEN.size?sw("var(--ac)","⚖️ Empate decidido por critérios fora da tabela"):""}${PREV?`<b class="lkt">Último campeonato fechado: ${PREV.l}</b>`+sw("#d99a00","👑 KOTM")+sw("#94a3b8","🥈 Vice")+sw("#b46e3c","🥉 Pódio")+sw("#ef4444","🚽 TOTM"):""}</div>`;
+const DL=(()=>{const i=R.length,s=stats(R.slice(0,-1)),F=(n,e)=>Object.entries(FL).reduce((a,[k,f])=>a+(+k<i?(f[n]||[]).filter(x=>x==e).length:0),0);Object.entries(s).forEach(([n,c])=>{c.RW=F(n,"🎖️");c.RC=F(n,"🧻");c.KC=(KM[n]||[]).length;c.TC=(TM[n]||[]).length});const o={};rank(s,c=>[...pk(c),c.RW,-c.RC,c.KC,-c.TC]).forEach(x=>o[x.n]=x.p);return o})();
+const arw=r=>{const d=DL[r.n]?DL[r.n]-r.p:0;return d?`<small class="mv ${d>0?"up":"dn"}">${d>0?"▲":"▼"}${Math.abs(d)}</small>`:""};
 let SC=null,SD=1;
 function srt(k){if(!k||k==SC&&SD<0){SC=null;SD=1}else if(k==SC)SD=-1;else{SC=k;SD=1}tb()}
 function tb(){const L=GL.slice();if(SC)L.sort((a,b)=>(b.c[SC]-a.c[SC])*SD);$("tb").innerHTML=mkT(L.map(o=>({n:o.n,c:o.c,p:o.p,cls:[TIEN.has(o.n)?"tie":"",PQ[o.n]||""].join(" ").trim()})),{hd:1,sc:SC,sd:SD})}
@@ -288,7 +309,7 @@ return`<details class="card"${ix==0?" open":""}><summary><div class="ph"><b>🏆
 const ln=(p,r,pre,hp)=>{const n=bn(p),f=(FD[r.i]||{})[n]||[];return`<div class="l ${({"🥇":"g1","🥈":"g2","🥉":"g3","💩":"gw","🔻":"gx"})[pre]||"go"}${n==hp?" hl":""}">${pre} ${nl(n)}${has(p,"*")?" ✳️":""}${has(p,"🔒")?" 🔒":""}${has(p,"⚽")&&GR.has(n+"|"+r.d)?" ⚽":""}${f.map(e=>" "+e).join("")}</div>`};
 const card=(r,hp)=>{let k=nT(r);const P=[],O=[];r.o.forEach(p=>{if(p[0]=="~"){P.push(ln(p,r,"💨",hp));return}k++;(k<4?P:O).push(ln(p,r,["🥇","🥈","🥉"][k-1]||k+"º",hp))});
 const g=a=>a.length?`<div class="grp">${a.join("")}</div>`:"";
-return`<div class="card rd" style="border-left-color:hsl(${(+r.d.split("/")[1]-1)*30},70%,55%)">${ANUL[r.i]?`<div class="anul">⚠️ Rodada anulada: ${ANUL[r.i]}</div>`:""}<div class="rwrap"><div class="rlist">${g(P)}${g(O)}${g([ln(r.w,r,"💩",hp)])}${g(r.x.map(n=>ln(n,r,"🔻",hp)))}</div><div class="rmeta"><b class="rn">${r.i}ª rodada</b><span class="ch">📅 ${r.d}</span><span class="ch">🏟️ ${r.loc}</span><span class="ch">❤️ ${r.v} vidas</span></div></div></div>`};
+return`<div class="card rd" style="border-left-color:hsl(${(+r.d.split("/")[1]-1)*30},70%,55%)">${ANUL[r.i]?`<div class="anul">⚠️ ${ANUL[r.i]}</div>`:""}<div class="rwrap"><div class="rlist">${g(P)}${g(O)}${g([ln(r.w,r,"💩",hp)])}${g(r.x.map(n=>ln(n,r,"🔻",hp)))}</div><div class="rmeta"><b class="rn">${r.i}ª rodada</b><span class="ch">📅 ${r.d}</span><span class="ch">🏟️ ${r.loc}</span><span class="ch">❤️ ${r.v} vidas</span><span class="ch">👥 ${r.o.length+1} jogadores</span></div></div></div>`};
 function rd(){const p=$("fp").value,l=$("fl").value,v=$("fv").value;const L=R.slice().reverse().filter(r=>(!p||[...r.o.map(bn),bn(r.w),...r.x].includes(p))&&(!l||r.loc==l)&&(!v||r.v==v));
 $("cnt").textContent=`Mostrando ${L.length} de ${R.length} rodadas${p||l||v?" · para limpar um filtro, escolha o título dele (Jogador, Local ou Vidas)":""}`;$("rds").innerHTML=L.map(r=>card(r,p)).join("")||'<p class="note">Nada encontrado.</p>'}
 const opt=(a,t)=>`<option value="">${t}</option>`+a.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join("");
@@ -298,7 +319,7 @@ $("fv").innerHTML=opt([...new Set(R.map(r=>r.v))].sort().map(x=>[x,x+" vidas"]),
 ["fp","fl","fv"].forEach(i=>$(i).onchange=rd);rd();
 // perfis
 const PL={};NAMES.forEach(n=>PL[n]=[]);
-R.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const n=bn(p);if(p[0]=="~")PL[n].push([r,"d"]);else{k++;PL[n].push([r,""+k])}});PL[bn(r.w)].push([r,"w"]);r.x.forEach(n=>PL[n].push([r,"x"]))});
+R.forEach(r=>{let k=nT(r);r.o.forEach(p=>{const n=bn(p);if(p[0]!="~"){k++;PL[n].push([r,""+k])}});PL[bn(r.w)].push([r,"w"]);r.x.forEach(n=>PL[n].push([r,"x"]))});
 const POS={};R.forEach(r=>{const m={};let k=nT(r);r.o.forEach(p=>{if(p[0]!="~"){k++;m[bn(p)]=k}});m[bn(r.w)]=k+1;POS[r.i]=m});
 $("ps").innerHTML='<option value="">Selecione um jogador</option>'+GL.map(o=>`<option value="${o.n}">${E[o.n]} ${o.n}</option>`).join("");
 function NR(n){const o=[],mine=PL[n];let cw=0,cc=0,i=mine.length-1;while(i>=0&&mine[i][1]=="1"){cw++;i--}i=mine.length-1;while(i>=0&&mine[i][1]=="w"){cc++;i--}
@@ -307,6 +328,19 @@ ck("🎖️","Vitórias seguidas",cw,REC[0].v);ck("🧻","Cocôzinhos seguidos",
 const FCH="Toque numa bolinha para ver a rodada e a data.";
 function fci(t){$("fci").textContent=t}
 document.addEventListener("click",e=>{if(!(e.target.closest&&e.target.closest(".fc"))){const x=$("fci");if(x)x.textContent=FCH}});
+function vsr(a,b){const el=$("vsr");if(!b){el.innerHTML="";return}let x=0,y=0,wa=0,wb=0,fa=0,fb=0;const H=[];R.forEach(r=>{const m=POS[r.i];if(m[a]==null||m[b]==null)return;const f=m[a]<m[b];H.push([r,f?a:b]);f?x++:y++;if(m[a]==1)wa++;if(m[b]==1)wb++;if(m[a]+m[b]==3){m[a]==1?fa++:fb++}});const t=H.length;
+const row=(l,p,q,inv)=>`<div class="vsl"><b class="${(inv?p<q:p>q)?"up":""}">${p}</b><span>${l}</span><b class="${(inv?q<p:q>p)?"up":""}">${q}</b></div>`;
+const jm=n=>{let c=0,m=0;PL[n].forEach(([r,k])=>{if(k=="x")return;c=k=="1"?0:c+1;if(c>m)m=c});return m};
+const A=GS[a],B=GS[b],pod=c=>Math.round((c.m1+c.m2+c.m3)/c.g*100);
+let h=`<div class="vsl"><b>${E[a]} ${a}</b><span>x</span><b>${E[b]} ${b}</b></div>`;
+if(t){const pa=Math.round(x/t*100);let st=1;while(st<t&&H[t-1-st][1]==H[t-1][1])st++;
+h+=`<div class="vsbar"><i style="width:${x/t*100}%"></i></div><div class="vsp"><b>${pa}%</b><span>terminou na frente</span><b>${100-pa}%</b></div>`;
+h+=`<p class="vsv">${t<5?"Poucos encontros para um veredito.":pa>=45&&pa<=55?"⚖️ Confronto equilibrado":`💪 ${x>y?a:b} leva a melhor`}</p>`;
+h+=`<p class="note">Últimos ${Math.min(5,t)} encontros (antigo → recente), com quem ficou na frente:</p><div class="vsf">${H.slice(-5).map(([r,w])=>`<span class="${w==a?"va":"vb"}">${E[w]}<small>${r.d.slice(0,5)}</small></span>`).join("")}</div>`;
+h+=`<p class="note">🔥 ${H[t-1][1]} terminou à frente ${st>1?`nos últimos <b>${st}</b> encontros`:"no último encontro"}.</p>`;
+h+=`<h3>Nos ${t} jogos juntos</h3>${row("Na frente",x,y)}${row("🥇",wa,wb)}${row("🥅 Final entre os dois",fa,fb)}`}else h+='<p class="note">Nunca jogaram juntos.</p>';
+h+=`<h3>Carreira</h3>${row("📊 Jogos",A.g,B.g)}${row("🥇",A.m1,B.m1)}${row("% pódio",pod(A),pod(B))}${row("💩",A.w,B.w,1)}${row("🔒",A.L,B.L)}${row("⏳ Maior jejum",jm(a),jm(b),1)}`;
+el.innerHTML=h}
 function pf(n){show(4);$("ps").value=n;pr()}
 function pr(){const n=$("ps").value;if(!n){$("pf").innerHTML='<p class="note">Escolha um jogador na lista acima ou toque no nome dele em qualquer lugar do site.</p>';return}const o=GL.find(o=>o.n==n),c=o.c,T=R.length,cp=[...PR].reverse().find(x=>x.rs.length),cpo=cp&&cp.L.find(x=>x.n==n),sg=GL.reduce((a,o)=>a+o.c.g,0);
 const aw=GL.reduce((a,o)=>a+o.c.m1,0)/sg*100,ac=GL.reduce((a,o)=>a+o.c.w,0)/sg*100,pc=x=>c.g?Math.round(x/c.g*1000)/10:0;
@@ -318,7 +352,8 @@ const wv=NAMES.map(x=>BS.w[x]||0),cv=NAMES.map(x=>BS.c[x]||0),l5=NAMES.map(x=>LK
 const up=(x,y,inv)=>`<span class="${(inv?x<y:x>y)?"up":"dn"}">${x>y?"▲ acima":"▼ abaixo"} da média</span>`;
 const mine=PL[n];
 let mom="";{let cw=0,cc=0,i=mine.length-1;while(i>=0&&mine[i][1]=="1"){cw++;i--}i=mine.length-1;while(i>=0&&mine[i][1]=="w"){cc++;i--}const li=[...mine].reverse().findIndex(x=>x[1]=="1");
-mom=cw>=2?`Está em sequência de <b>${cw}</b> vitórias seguidas.`:cc>=2?`Está em sequência de <b>${cc}</b> cocôzinhos seguidos.`:li==0?`Venceu a última rodada em que jogou (<b>${mine[mine.length-1][0].d}</b>).`:li>0?`Última vitória em <b>${mine[mine.length-1-li][0].d}</b>: ${li>1?"já são":"já é"} <b>${li}</b> rodada${li>1?"s":""} sem vencer.`:""}
+mom=cw>=2?`Está em sequência de <b>${cw}</b> vitórias seguidas.`:cc>=2?`Está em sequência de <b>${cc}</b> cocôzinhos seguidos.`:li==0?`Venceu a última rodada em que jogou (<b>${mine[mine.length-1][0].d}</b>).`:""}
+let jj="";{let cur=0,max=0,last="";mine.forEach(([r,t])=>{if(t=="x")return;if(t=="1"){cur=0;last=r.d}else max=Math.max(max,++cur)});const q=x=>`<b>${x}</b> rodada${x==1?"":"s"}`;jj=cur?`Jejum: ${q(cur)} sem vencer${last?` (última vitória em ${last})`:" (ainda não venceu)"}. Maior jejum: ${q(max)}.`:`Sem jejum: venceu a última que jogou. Maior jejum: ${q(max)}.`}
 let fr="",ca="";{const h2={};R.forEach(r=>{const m=POS[r.i];if(m[n]==null)return;for(const o in m){if(o==n)continue;const x=h2[o]=h2[o]||[0,0];if(m[n]<m[o])x[0]++;else x[1]++}});const L=Object.entries(h2).map(([o,x])=>({o,w:x[0],l:x[1],t:x[0]+x[1]})).filter(x=>x.t>=8);
 const f=L.slice().sort((a,b)=>b.w/b.t-a.w/a.t||b.t-a.t)[0],k=L.slice().sort((a,b)=>b.l/b.t-a.l/a.t||b.t-a.t)[0],p=[];
 if(f&&f.w/f.t>=.6)p.push(`Freguês: <b>${nl(f.o)}</b> (à frente em <b>${f.w}</b> de ${f.t} rodadas juntos)`);if(k&&k.l/k.t>=.4)p.push(`Carrasco: <b>${nl(k.o)}</b> (atrás em <b>${k.l}</b> de ${k.t})`);fr=p.find(x=>x.startsWith("Freguês"))||"";ca=p.find(x=>x.startsWith("Carrasco"))||""}
@@ -330,13 +365,13 @@ const ob=[["📅",`Estreou em <b>${PL[n][0][0].d}</b> e esteve em <b>${c.g}</b> 
 ["🏅",`Chega ao pódio em <b>${pc(c.m1+c.m2+c.m3)}%</b> das rodadas.${c.g>=5?rkp((c.m1+c.m2+c.m3)/c.g,pv," (5+ jogos)"):""}`],
 ["💩",`Leva o cocôzinho em <b>${pc(c.w)}%</b> · média geral ${ac.toFixed(1)}% ${up(pc(c.w),ac,1)}`],
 ["🔥",`Maior sequência: <b>${BS.w[n]||0}</b> vitória(s)${rkp(BS.w[n]||0,wv)} e <b>${BS.c[n]||0}</b> cocôzinho(s) seguidos${rkp(BS.c[n]||0,cv,"",1)}`]];
-if(mom)ob.push(["⏱️",mom]);if(fr)ob.push(["😏",fr]);if(ca)ob.push(["😈",ca]);if(evo)ob.push(["📈",evo]);if(vd)ob.push(["❤️",vd]);
+if(mom)ob.push(["⏱️",mom]);ob.push(["⏳",jj]);{const f=c.m1+c.m2;if(f)ob.push(["🥅",`Pênaltis: <b>${f}</b> ${f>1?"finais":"final"}, <b>${c.m1}</b> ${c.m1==1?"vencida":"vencidas"} e <b>${c.m2}</b> ${c.m2==1?"perdida":"perdidas"} (<b>${Math.round(c.m1/f*100)}%</b> de aproveitamento).`])}if(fr)ob.push(["😏",fr]);if(ca)ob.push(["😈",ca]);if(evo)ob.push(["📈",evo]);if(vd)ob.push(["❤️",vd]);
 if(bm)ob.push(["🗓️",`Mês mais forte: <b>${fm(bm[0])}</b> (${bm[1]} vitória${bm[1]>1?"s":""})${dia}`]);
 if(LK[5][n]||LK[3][n])ob.push(["🔒",`Cadeados: <b>${LK[5][n]||0}</b> em 5 vidas${rkp(LK[5][n]||0,l5)} e <b>${LK[3][n]||0}</b> em 3 vidas${rkp(LK[3][n]||0,l3)}`]);
 if((KM[n]||[]).length)ob.push(["👑",`KOTM em <b>${KM[n].join(", ")}</b>.${rkp(c.KC,kv)}`]);
 if((TM[n]||[]).length)ob.push(["🚽",`TOTM em <b>${TM[n].join(", ")}</b>.${rkp(c.TC,tv,"",1)}`]);
 if(c.g<8)ob.push(["⚠️","Poucos jogos até agora: as taxas ainda não são muito confiáveis."]);const nrr=NR(n);if(nrr.length)ob.push(["🎯",nrr.join("<br>")]);
-$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">📋 <b>${o.p}º</b> na classificação geral</div><div class="mu">📍 ${cpo?`<b>${cpo.p}º</b> no campeonato ${cp.l}${cp.open?" (em disputa)":""}`:`não jogou no campeonato ${cp?cp.l:"—"}`}</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}" onclick="fci(this.title)">${hv(x[1])}</span>`).join("")}</div><p class="note" id="fci">Toque numa bolinha para ver a rodada e a data.</p><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
+$("pf").innerHTML=`<div class="card"><div class="pfh"><div class="pfe">${E[n]}</div><div><h2>${n}</h2><div class="mu">📋 <b>${o.p}º</b> na classificação geral</div><div class="mu">📍 ${cpo?`<b>${cpo.p}º</b> no campeonato ${cp.l}${cp.open?" (em disputa)":""}`:`não jogou no campeonato ${cp?cp.l:"—"}`}</div></div></div><div class="sts">${[["📊",c.g],["🥇",c.m1],["🥈",c.m2],["🥉",c.m3],["💩",c.w],["✳️",c.a],["🔻",c.x],["👑",c.KC],["🚽",c.TC]].map(([a,b])=>`<span class="sp">${a} <b>${b}</b></span>`).join("")}</div><h3>Últimas ${ls.length} rodadas <span class="mu">(antiga → recente)</span></h3><div class="form">${ls.map(x=>`<span class="fc ${hc(x[1])}" title="${x[0].i}ª rodada · ${x[0].d}" onclick="fci(this.title)">${hv(x[1])}</span>`).join("")}</div><p class="note" id="fci">Toque numa bolinha para ver a rodada e a data.</p><button class="vsb" onclick="$('vsw').hidden=!$('vsw').hidden">⚔️ Confronto direto</button><div id="vsw" hidden><select id="vs" onchange="vsr('${n}',this.value)"><option value="">Escolha o adversário</option>${GL.filter(x=>x.n!=n).map(x=>`<option value="${x.n}">${E[x.n]} ${x.n}</option>`).join("")}</select><div id="vsr"></div></div><h3>Observações</h3><div class="obs">${ob.map(([i,t])=>`<div class="ob"><span>${i}</span><div>${t}</div></div>`).join("")}</div></div>`}
 $("ps").onchange=pr;pr();
 // abas
 const N=["📋 Tabela","📅 Rodadas","🏆 Campeonatos","🏛️ Hall da Fama","👤 Perfis"];
